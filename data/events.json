@@ -1,4 +1,17 @@
 {
-  "generated": "2026-11-29T19:02:42",
-  "events": []
+  "generated": "2026-11-30T12:11:26",
+  "events": [
+    {
+      "kind": "new",
+      "id": "iari-3936fffe2445",
+      "org": "ICAR-IARI New Delhi",
+      "title": "Direct Recruitment to the Post of Technical Assistant (T-3) and Senior Technical Assistant (T-4) in ICAR Institutes",
+      "url": "https://www.iari.res.in/files/Latest-News/NOTIFICATION_DIRECT_RECRUITMENT_20112026.pdf",
+      "apply_page": "https://www.iari.res.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": false,
+      "urgency": "new"
+    }
+  ]
 }
