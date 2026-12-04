@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-03T13:08:58",
+  "generated": "2026-12-04T03:33:22",
   "events": [
     {
-      "kind": "new",
-      "id": "pau-85a7e4beacb0",
-      "org": "Punjab Agricultural University",
-      "title": "Withdrawal of the post of Assistant Professor (Remote Sensing & Geographic Information System) (Advt. No. 03/2026)",
-      "url": "https://www.pau.edu/index.php?_act=manageBanner&amp;DO=viewBannerDetail&amp;intID=7688",
-      "apply_page": "https://www.pau.edu/",
-      "days_left": null,
-      "last_date": null,
-      "via_news": false,
-      "urgency": "new"
+      "kind": "deadline",
+      "id": "iiss-bhopal-89c0e192c8fa",
+      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
+      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
+      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
+      "apply_page": "https://iiss.res.in/recruitment.php",
+      "days_left": 7,
+      "last_date": "2026-12-11",
+      "threshold": 7,
+      "urgency": "warning"
     }
   ]
 }
