@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-04T03:33:22",
+  "generated": "2026-12-04T19:38:08",
   "events": [
     {
-      "kind": "deadline",
-      "id": "iiss-bhopal-89c0e192c8fa",
-      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
-      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
-      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
-      "apply_page": "https://iiss.res.in/recruitment.php",
-      "days_left": 7,
-      "last_date": "2026-12-11",
-      "threshold": 7,
-      "urgency": "warning"
+      "kind": "new",
+      "id": "icar-news-d9228b3c0c1e",
+      "org": "ICAR institutes & Agricultural Universities",
+      "title": "ICAR-CRRI Technical Assistant (TA) Recruitment 2026: Walk-in",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTNwY2NsajZkZzJfZ0lrd0htWnhrbloyNEFfRnF5dnZ3MXR1SlpwZ0p0dklkQWlQR2otZ1otbUxGd2ZUNW1UVE1kLXA0eXh4ZnRuRVBUY0t4NDNKcjQ0NlFIUHhjWkZsbHRlNDlyMVhEaTFUZ01BakNrelRYS2R0SDBKeVptN2xYay1saDluS0Z0eU1uZEU4ZGFiVQ?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
     }
   ]
 }
