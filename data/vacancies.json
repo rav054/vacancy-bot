@@ -814,7 +814,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "enriched": true
     },
     "professor-news-8336c1a98882": {
@@ -1865,7 +1865,7 @@
       "location": "",
       "opening_date": null,
       "last_date": "2027-01-12",
-      "published": "2026-11-26",
+      "published": "2026-11-27",
       "via_news": true,
       "context": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027  (FreeJobAlert.Com)",
       "id": "icar-news-79d94ffa8e7b",
@@ -1886,7 +1886,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-05"
     },
     "ibps-4b131a473f2b": {
       "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
@@ -2357,10 +2357,42 @@
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "enriched": true
+    },
+    "sau-news-b147bf7bb529": {
+      "title": "ANGRAU (IT Cell) Recruitment 2026 – Walkin for 3 Research Associate, Young Professional Posts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWxZQUpYOE1PQTFGUUdfZXRISFVkOGJRUEdiaERVTm9MbXdmcjRObXl4UFNrWVc2Vk8tdlFiTlM1TDU1REVDVHF2MTNlTGI5bVpjMGg0TlhFdVE2dnRtMGdmZGNZVnZhOG5DeWl6YjVSeWJCbURpa3ppTWFhWEsyU196TkE1NTA3UkRzSVFvR09iakZGZlh1S1hUTjBLN2dfZ09sakNIM1NCaG45S3ZCb3ZrWTJ1QQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-05",
+      "via_news": true,
+      "context": "ANGRAU (IT Cell) Recruitment 2026 – Walkin for 3 Research Associate, Young Professional Posts  (FreeJobAlert.Com)",
+      "id": "sau-news-b147bf7bb529",
+      "source_id": "sau-news",
+      "org": "State Agricultural Universities (teaching & scientist posts)",
+      "category": "academia",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "research associate",
+        "young professional",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-05T11:07:43",
+    "last_run": "2026-12-05T19:07:04",
     "new_count": 1,
     "event_count": 1
   },
@@ -2369,187 +2401,187 @@
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-05T11:05:24"
+      "at": "2026-12-05T19:04:43"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-05T11:05:25"
+      "at": "2026-12-05T19:04:43"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-05T11:05:27"
+      "at": "2026-12-05T19:04:45"
     },
     "iisr": {
       "ok": true,
       "scanned": 4,
       "found": 0,
-      "at": "2026-12-05T11:05:31"
+      "at": "2026-12-05T19:04:49"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-05T11:05:32"
+      "at": "2026-12-05T19:04:50"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-05T11:05:34"
+      "at": "2026-12-05T19:04:54"
     },
     "icar-soil-news": {
       "ok": true,
       "scanned": 8,
       "found": 1,
-      "at": "2026-12-05T11:05:34"
+      "at": "2026-12-05T19:04:55"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 56,
-      "found": 3,
-      "at": "2026-12-05T11:05:34"
+      "scanned": 69,
+      "found": 4,
+      "at": "2026-12-05T19:04:55"
     },
     "kvk-projects-news": {
       "ok": true,
       "scanned": 87,
       "found": 6,
-      "at": "2026-12-05T11:05:35"
+      "at": "2026-12-05T19:04:55"
     },
     "ibps": {
       "ok": true,
       "scanned": 9,
       "found": 3,
-      "at": "2026-12-05T11:05:38"
+      "at": "2026-12-05T19:04:58"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-05T11:07:21"
+      "at": "2026-12-05T19:06:43"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 39,
+      "scanned": 35,
       "found": 0,
-      "at": "2026-12-05T11:07:21"
+      "at": "2026-12-05T19:06:43"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 7,
       "found": 0,
-      "at": "2026-12-05T11:07:22"
+      "at": "2026-12-05T19:06:43"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 23,
+      "scanned": 24,
       "found": 0,
-      "at": "2026-12-05T11:07:22"
+      "at": "2026-12-05T19:06:43"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 73,
+      "scanned": 74,
       "found": 0,
-      "at": "2026-12-05T11:07:23"
+      "at": "2026-12-05T19:06:44"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 58,
+      "scanned": 56,
       "found": 0,
-      "at": "2026-12-05T11:07:23"
+      "at": "2026-12-05T19:06:44"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 4,
       "found": 0,
-      "at": "2026-12-05T11:07:24"
+      "at": "2026-12-05T19:06:45"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 56,
+      "scanned": 59,
       "found": 1,
-      "at": "2026-12-05T11:07:24"
+      "at": "2026-12-05T19:06:45"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-05T11:07:35"
+      "at": "2026-12-05T19:06:56"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 54,
+      "scanned": 55,
       "found": 0,
-      "at": "2026-12-05T11:07:36"
+      "at": "2026-12-05T19:06:56"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 59,
+      "scanned": 61,
       "found": 0,
-      "at": "2026-12-05T11:07:36"
+      "at": "2026-12-05T19:06:57"
     },
     "upsssc-news": {
       "ok": true,
       "scanned": 72,
       "found": 0,
-      "at": "2026-12-05T11:07:37"
+      "at": "2026-12-05T19:06:57"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 5,
+      "scanned": 8,
       "found": 0,
-      "at": "2026-12-05T11:07:37"
+      "at": "2026-12-05T19:06:57"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 60,
+      "scanned": 59,
       "found": 0,
-      "at": "2026-12-05T11:07:37"
+      "at": "2026-12-05T19:06:58"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 2,
       "found": 1,
-      "at": "2026-12-05T11:07:38"
+      "at": "2026-12-05T19:06:58"
     },
     "pau": {
       "ok": true,
       "scanned": 4,
       "found": 1,
-      "at": "2026-12-05T11:07:40"
+      "at": "2026-12-05T19:07:00"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 64,
       "found": 6,
-      "at": "2026-12-05T11:07:40"
+      "at": "2026-12-05T19:07:00"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 56,
-      "found": 4,
-      "at": "2026-12-05T11:07:40"
+      "scanned": 59,
+      "found": 5,
+      "at": "2026-12-05T19:07:01"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 57,
+      "scanned": 64,
       "found": 1,
-      "at": "2026-12-05T11:07:41"
+      "at": "2026-12-05T19:07:01"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 73,
       "found": 0,
-      "at": "2026-12-05T11:07:41"
+      "at": "2026-12-05T19:07:02"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 12,
       "found": 0,
-      "at": "2026-12-05T11:07:42"
+      "at": "2026-12-05T19:07:02"
     }
   }
 }
