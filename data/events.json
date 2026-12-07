@@ -1,4 +1,29 @@
 {
-  "generated": "2026-12-06T19:04:44",
-  "events": []
+  "generated": "2026-12-07T12:01:07",
+  "events": [
+    {
+      "kind": "new",
+      "id": "kvk-projects-news-8dd86df77855",
+      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
+      "title": "ICAR-IARI Young Professional II Recruitment 2027 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3paZzE2VTZHZW9xNVFYMFJCWGoxaG15TkJaS05TbkYtUzdfRnNiWkRpNkVKRWFubk5uVEU1Z1Mya2REN0dWX3FNUU1tMW4tSGFwRWZUM2RDOVBEYWtkTkd2V2F5ZHdGU29zT0gxUFUzWmQ5QzBnbFBOdHdzT3F2amEtQURfRFA1cC1ROU5KRlZyRjQ0RktlQmpqSVhHRjMz?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "sau-news-4583885c1524",
+      "org": "State Agricultural Universities (teaching & scientist posts)",
+      "title": "ANGRAU Research Associate (Plant Breeding) Recruitment 2026: Walk-in",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem1RRW10b0VRSnRKX3ZleTdHU2lOUUNxTHo4TVA1SjRIV0RPSFV2R3cyaFpFeGgxd3dDSmxNU2I0RW91dkppblhxeXlWSkgzZnV2cUpDQmdELW12R1hvSTlfZlVzeUk4QjRWMjU5c3RmdkcxTHN5WXRBNXV5NU1HOTd4N0FWeFh5UV8ybnAzMlVDUjM2WVlCaFB4a2dmMm1LSmxSRzJn?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    }
+  ]
 }
