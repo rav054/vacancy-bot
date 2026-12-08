@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-07T12:01:07",
+  "generated": "2026-12-08T00:21:15",
   "events": [
     {
-      "kind": "new",
-      "id": "kvk-projects-news-8dd86df77855",
-      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
-      "title": "ICAR-IARI Young Professional II Recruitment 2027 – Apply Online",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3paZzE2VTZHZW9xNVFYMFJCWGoxaG15TkJaS05TbkYtUzdfRnNiWkRpNkVKRWFubk5uVEU1Z1Mya2REN0dWX3FNUU1tMW4tSGFwRWZUM2RDOVBEYWtkTkd2V2F5ZHdGU29zT0gxUFUzWmQ5QzBnbFBOdHdzT3F2amEtQURfRFA1cC1ROU5KRlZyRjQ0RktlQmpqSVhHRjMz?oc=5",
-      "apply_page": "https://icar.org.in/",
-      "days_left": null,
-      "last_date": null,
-      "via_news": true,
-      "urgency": "new"
+      "kind": "deadline",
+      "id": "iiss-bhopal-89c0e192c8fa",
+      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
+      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
+      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
+      "apply_page": "https://iiss.res.in/recruitment.php",
+      "days_left": 3,
+      "last_date": "2026-12-11",
+      "threshold": 3,
+      "urgency": "critical"
     },
     {
       "kind": "new",
-      "id": "sau-news-4583885c1524",
+      "id": "sau-news-dae83f89a98f",
       "org": "State Agricultural Universities (teaching & scientist posts)",
-      "title": "ANGRAU Research Associate (Plant Breeding) Recruitment 2026: Walk-in",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem1RRW10b0VRSnRKX3ZleTdHU2lOUUNxTHo4TVA1SjRIV0RPSFV2R3cyaFpFeGgxd3dDSmxNU2I0RW91dkppblhxeXlWSkgzZnV2cUpDQmdELW12R1hvSTlfZlVzeUk4QjRWMjU5c3RmdkcxTHN5WXRBNXV5NU1HOTd4N0FWeFh5UV8ybnAzMlVDUjM2WVlCaFB4a2dmMm1LSmxSRzJn?oc=5",
+      "title": "PAU Senior Research Fellow (Plant Breeding and Genetics) Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEF1VEFPSi1XNDdmbXBHcUVnRWt5RnQxZTd4cnJnaERfdFVEd2dJWE55OHkwRk9LNEJpa0g4LVpoVzZvYzJkSUFYckttVEI0SDdJSERlYmtoSTBMS1g4cUU1R2xsVkxoak0xTEczSFhQTmVJcmdqVEgzVTZLNWxZbnFEWi1laGhHRExUM3BB?oc=5",
       "apply_page": "https://icar.org.in/",
       "days_left": null,
       "last_date": null,
