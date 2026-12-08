@@ -657,7 +657,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-08",
       "enriched": true
     },
     "sau-news-42ae14933357": {
@@ -2482,199 +2482,295 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "enriched": true
+    },
+    "professor-news-33ff867787e4": {
+      "title": "IIFM Assistant Professor Recruitment 2027 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGE5VTM3XzcyTzhJLVB5ajh2dHdCTFdqeFFXVnh2UWw5d0JpdHdTX05GSEVoekwxdmJqT04yd3dkc3pYTkVBS0hnS3lyYVJJd2F3dVduTlczQVZLSi1qUm5pcHdnczdHVG8ydUhYeE5UeDhabGYxRjBYQk43VDJKMkVkNFFwT3V4N2NQXzREamc?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-02",
+      "via_news": true,
+      "context": "IIFM Assistant Professor Recruitment 2027 – Apply Online  (FreeJobAlert.Com)",
+      "id": "professor-news-33ff867787e4",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
+    },
+    "professor-news-b3d61e589ba1": {
+      "title": "NIT Warangal Visiting Assistant Professor Recruitment 2026: Walk-in",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDVvNzg3YzJIYjY0eWk3THZuZDlmc09xZXBYTHU3R0xpNkwwdWRjbUFfZ2ItcWFBbmpwcDZqc1N2RHZONnkwMFBEd3hwMVR2MHh3WjNWRDlGRklldC10UWJhMzdKUkZBSDgyYWxVejc5NFp3aVJicXJYNkc0WE9OM1VtcHBTbnRXYTVpd0doUWw5ai1LejEwM1M5TnR2N0dvbzE0ZExYWQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-03",
+      "via_news": true,
+      "context": "NIT Warangal Visiting Assistant Professor Recruitment 2026: Walk-in  (FreeJobAlert.Com)",
+      "id": "professor-news-b3d61e589ba1",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
+    },
+    "sau-news-5f9a0a204cf2": {
+      "title": "CCS HAU Assistant Professor Recruitment 2026, 92 Posts, Hard Copy by 14 Dec",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDFYb3B3SzRNVlhLcmx5VEUxM0lxZHdZbDNscVlKVkRVVHhyWDhTSkpXUXlQemJPelRod3JrMTRYT29wc2FtZ3YzcFJHOU8wM2FmNGk1cXlGWHFQNElRV0JRSjlWSWVFZkpESEpCSE93b0NJS0Rnc1dORnFma1ktOXFhUHhvYy0tUXI2Mk4xemFFQQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-08",
+      "via_news": true,
+      "context": "CCS HAU Assistant Professor Recruitment 2026, 92 Posts, Hard Copy by 14 Dec  (Adda247)",
+      "id": "sau-news-5f9a0a204cf2",
+      "source_id": "sau-news",
+      "org": "State Agricultural Universities (teaching & scientist posts)",
+      "category": "academia",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-08T13:39:41",
-    "new_count": 4,
-    "event_count": 4
+    "last_run": "2026-12-08T22:15:00",
+    "new_count": 3,
+    "event_count": 3
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-08T13:37:21"
+      "at": "2026-12-08T22:12:48"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-08T13:37:22"
+      "at": "2026-12-08T22:12:49"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-08T13:37:24"
+      "at": "2026-12-08T22:12:51"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-08T13:37:28"
+      "at": "2026-12-08T22:12:53"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-08T13:37:28"
+      "at": "2026-12-08T22:12:54"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-08T13:37:35"
+      "at": "2026-12-08T22:12:57"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "found": 1,
-      "at": "2026-12-08T13:37:35"
+      "at": "2026-12-08T22:12:57"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 58,
-      "found": 4,
-      "at": "2026-12-08T13:37:37"
+      "scanned": 54,
+      "found": 3,
+      "at": "2026-12-08T22:12:58"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 90,
+      "scanned": 89,
       "found": 6,
-      "at": "2026-12-08T13:37:38"
+      "at": "2026-12-08T22:12:58"
     },
     "ibps": {
       "ok": true,
       "scanned": 13,
       "found": 3,
-      "at": "2026-12-08T13:37:40"
+      "at": "2026-12-08T22:13:01"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-08T13:39:21"
+      "at": "2026-12-08T22:14:40"
     },
     "nabard-news": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-08T13:39:21"
+      "at": "2026-12-08T22:14:41"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 6,
       "found": 0,
-      "at": "2026-12-08T13:39:21"
+      "at": "2026-12-08T22:14:41"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 23,
+      "scanned": 21,
       "found": 0,
-      "at": "2026-12-08T13:39:22"
+      "at": "2026-12-08T22:14:41"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 77,
+      "scanned": 75,
       "found": 1,
-      "at": "2026-12-08T13:39:22"
+      "at": "2026-12-08T22:14:42"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 56,
+      "scanned": 55,
       "found": 0,
-      "at": "2026-12-08T13:39:23"
+      "at": "2026-12-08T22:14:42"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-08T13:39:23"
+      "at": "2026-12-08T22:14:42"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 56,
+      "scanned": 57,
       "found": 1,
-      "at": "2026-12-08T13:39:23"
+      "at": "2026-12-08T22:14:43"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-08T13:39:34"
+      "at": "2026-12-08T22:14:53"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 56,
+      "scanned": 54,
       "found": 0,
-      "at": "2026-12-08T13:39:35"
+      "at": "2026-12-08T22:14:53"
     },
     "forest-soil-news": {
       "ok": true,
       "scanned": 63,
       "found": 1,
-      "at": "2026-12-08T13:39:35"
+      "at": "2026-12-08T22:14:53"
     },
     "upsssc-news": {
       "ok": true,
       "scanned": 72,
       "found": 0,
-      "at": "2026-12-08T13:39:36"
+      "at": "2026-12-08T22:14:54"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 4,
+      "scanned": 3,
       "found": 0,
-      "at": "2026-12-08T13:39:36"
+      "at": "2026-12-08T22:14:54"
     },
     "state-psc-news": {
       "ok": true,
       "scanned": 60,
       "found": 0,
-      "at": "2026-12-08T13:39:36"
+      "at": "2026-12-08T22:14:54"
     },
     "state-agri-dept-news": {
       "ok": true,
-      "scanned": 2,
+      "scanned": 3,
       "found": 1,
-      "at": "2026-12-08T13:39:37"
+      "at": "2026-12-08T22:14:55"
     },
     "pau": {
       "ok": true,
       "scanned": 4,
       "found": 1,
-      "at": "2026-12-08T13:39:38"
+      "at": "2026-12-08T22:14:56"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 73,
+      "scanned": 69,
       "found": 6,
-      "at": "2026-12-08T13:39:38"
+      "at": "2026-12-08T22:14:57"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 59,
-      "found": 5,
-      "at": "2026-12-08T13:39:38"
+      "scanned": 58,
+      "found": 6,
+      "at": "2026-12-08T22:14:57"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 61,
+      "scanned": 57,
       "found": 3,
-      "at": "2026-12-08T13:39:39"
+      "at": "2026-12-08T22:14:58"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 74,
       "found": 0,
-      "at": "2026-12-08T13:39:40"
+      "at": "2026-12-08T22:14:58"
     },
     "cgiar-news": {
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "found": 0,
-      "at": "2026-12-08T13:39:40"
+      "at": "2026-12-08T22:14:58"
     }
   }
 }
