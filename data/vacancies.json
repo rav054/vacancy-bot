@@ -593,7 +593,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "enriched": true
     },
     "sau-news-058ee353478d": {
@@ -941,7 +941,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "enriched": true
     },
     "professor-news-55f7ccc30e84": {
@@ -1511,7 +1511,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "icar-news-02e38244d153": {
       "title": "Manipur Agriculture Department Recruitment 2026: 2 Vacancies, Apply Online",
@@ -1765,7 +1765,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "state-agri-dept-news-f466ffd129fe": {
       "title": "MPKV Recruitment 2026 – Apply Offline for Agriculture Assistant / Field Assistant Posts",
@@ -2075,7 +2075,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "fellowship-news-a42e724bda52": {
       "title": "NIT Warangal Junior Research Fellow (ECE) Recruitment 2026 – Apply Online",
@@ -2356,199 +2356,325 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "enriched": true
+    },
+    "kvk-projects-news-e1a2c781a0dc": {
+      "title": "CCS HAU Young Professional II Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdE1NSmVOY0ZET3lVUGk0Q2VrbldxNk95NG9hZVBHOVhQWmtxcWhiUGpKWkp1NDdNQ0x0Sk5GYS15cExmVmJVQXdYVjFnT3hPMEgtUUNPSkxuOE11Yy1kRGV2dUtONVk0UGZUX25HWkZMOXBuekxBWXlZZGN3bThxaXhQSlpxajJ5QndoeWYwRFRiTmc?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-11-06",
+      "via_news": true,
+      "context": "CCS HAU Young Professional II Recruitment 2026 – Apply Offline  (FreeJobAlert.Com)",
+      "id": "kvk-projects-news-e1a2c781a0dc",
+      "source_id": "kvk-projects-news",
+      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
+      "category": "research",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "icar",
+      "score": 4,
+      "matched": [
+        "young professional",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
+    },
+    "fert-psu-news-d536a812a291": {
+      "title": "National Seeds Corporation Trainee Recruitment 2026 – Apply Online for 177 Management Trainee, Junior Officer and Other Posts",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdHhKT1ZpTDhPMkMtZ0d5bFdaVlpqN3RnY2lxZXQ4MmM1cXoyWEhKV3IxZ3lPRkpfb05zTVJMYnVaektJa1VYSlVpbDJ3em5WTWhVdW5YR1JZTFc0RE0wMU01Nk8yeW85RXYwMVRndFRRNHB2cW5zT1l4cmtXMDVkZXlMTU1yYXF0ZVowSUQxNHYzeFRTcnlGcUg4ZkFDdw?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-04",
+      "via_news": true,
+      "context": "National Seeds Corporation Trainee Recruitment 2026 – Apply Online for 177 Management Trainee, Junior Officer and Other Posts  (FreeJobAlert.Com)",
+      "id": "fert-psu-news-d536a812a291",
+      "source_id": "fert-psu-news",
+      "org": "Fertiliser & seed PSUs (KRIBHCO, NFL, RCF, FACT, NSC, PPL)",
+      "category": "psu",
+      "apply_page": "https://www.kribhco.net/",
+      "checklist": "iffco",
+      "score": 6,
+      "matched": [
+        "management trainee",
+        "trainee",
+        "officer",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
+    },
+    "fellowship-news-dfea457ed627": {
+      "title": "U-SAC Recruitment 2026 – Walkin for 5 Research Associate, Project Associate Posts",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcEZtUDAyWjJ2UWJfeXBzX0RLN1VTWHAxekFqQzFwWmFIeXY4UUJPcFpFR2dveTllRnNkblRDclc3c3RfZGQ4M3FlTWlwWUJqUVkzaFNfRjhQMlRTN2lMbjdXV2ZTLVgyZ1pFTGlTcXBtc0RWMmpjT0ZmTlVCSUM5NS1xcVZNdnN4Umd2akc0WU1LbEgyaWVaRThoNHJMWGlRTnR6OFJCbF8?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-08",
+      "via_news": true,
+      "context": "U-SAC Recruitment 2026 – Walkin for 5 Research Associate, Project Associate Posts  (FreeJobAlert.Com)",
+      "id": "fellowship-news-dfea457ed627",
+      "source_id": "fellowship-news",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "category": "fellowship",
+      "apply_page": "https://csirhrdg.res.in/",
+      "checklist": "fellowship",
+      "score": 4,
+      "matched": [
+        "research associate",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
+    },
+    "fellowship-news-05bc776014e9": {
+      "title": "IIT Indore Junior Research Fellow (DAASE) Recruitment 2026 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkc4VTJjS1dCanUyWVU2TlZ3WGl6OF9UalBMWWR2NWtEak5INUJkZ2R2U245b0pmdDJFc0lqRGxtam9KVC05ZEJ6TDdHYU1LNVdYRFpsbG9DcVdBMldvaVBkZUNUbVNlRXFBRE53NEtSUVVOYkQ4VlFUYmdheTZTbXBxYlBaak5Ba3B4YzJtWjlSNV9WTzZCN0d1dm9TRmdPN1Y4NQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-01",
+      "via_news": true,
+      "context": "IIT Indore Junior Research Fellow (DAASE) Recruitment 2026 – Apply Online  (FreeJobAlert.Com)",
+      "id": "fellowship-news-05bc776014e9",
+      "source_id": "fellowship-news",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "category": "fellowship",
+      "apply_page": "https://csirhrdg.res.in/",
+      "checklist": "fellowship",
+      "score": 4,
+      "matched": [
+        "junior research fellow",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-08T00:21:15",
-    "new_count": 1,
-    "event_count": 2
+    "last_run": "2026-12-08T13:39:41",
+    "new_count": 4,
+    "event_count": 4
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-08T00:18:54"
+      "at": "2026-12-08T13:37:21"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-08T00:18:55"
+      "at": "2026-12-08T13:37:22"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-08T00:18:56"
+      "at": "2026-12-08T13:37:24"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-08T00:19:00"
+      "at": "2026-12-08T13:37:28"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-08T00:19:00"
+      "at": "2026-12-08T13:37:28"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-08T00:19:06"
+      "at": "2026-12-08T13:37:35"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "found": 1,
-      "at": "2026-12-08T00:19:06"
+      "at": "2026-12-08T13:37:35"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 59,
-      "found": 5,
-      "at": "2026-12-08T00:19:06"
+      "scanned": 58,
+      "found": 4,
+      "at": "2026-12-08T13:37:37"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 93,
+      "scanned": 90,
       "found": 6,
-      "at": "2026-12-08T00:19:07"
+      "at": "2026-12-08T13:37:38"
     },
     "ibps": {
       "ok": true,
-      "scanned": 1,
-      "found": 0,
-      "at": "2026-12-08T00:19:08"
+      "scanned": 13,
+      "found": 3,
+      "at": "2026-12-08T13:37:40"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-08T00:20:54"
+      "at": "2026-12-08T13:39:21"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 23,
+      "scanned": 24,
       "found": 0,
-      "at": "2026-12-08T00:20:54"
+      "at": "2026-12-08T13:39:21"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 6,
       "found": 0,
-      "at": "2026-12-08T00:20:55"
+      "at": "2026-12-08T13:39:21"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 24,
+      "scanned": 23,
       "found": 0,
-      "at": "2026-12-08T00:20:55"
+      "at": "2026-12-08T13:39:22"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 75,
-      "found": 0,
-      "at": "2026-12-08T00:20:55"
+      "scanned": 77,
+      "found": 1,
+      "at": "2026-12-08T13:39:22"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 54,
+      "scanned": 56,
       "found": 0,
-      "at": "2026-12-08T00:20:56"
+      "at": "2026-12-08T13:39:23"
     },
     "dairy-coop-news": {
       "ok": true,
-      "scanned": 3,
+      "scanned": 5,
       "found": 0,
-      "at": "2026-12-08T00:20:56"
+      "at": "2026-12-08T13:39:23"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 53,
+      "scanned": 56,
       "found": 1,
-      "at": "2026-12-08T00:20:57"
+      "at": "2026-12-08T13:39:23"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-08T00:21:08"
+      "at": "2026-12-08T13:39:34"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 59,
+      "scanned": 56,
       "found": 0,
-      "at": "2026-12-08T00:21:08"
+      "at": "2026-12-08T13:39:35"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 65,
-      "found": 0,
-      "at": "2026-12-08T00:21:09"
+      "scanned": 63,
+      "found": 1,
+      "at": "2026-12-08T13:39:35"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 71,
+      "scanned": 72,
       "found": 0,
-      "at": "2026-12-08T00:21:09"
+      "at": "2026-12-08T13:39:36"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 3,
+      "scanned": 4,
       "found": 0,
-      "at": "2026-12-08T00:21:09"
+      "at": "2026-12-08T13:39:36"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 58,
+      "scanned": 60,
       "found": 0,
-      "at": "2026-12-08T00:21:10"
+      "at": "2026-12-08T13:39:36"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 2,
       "found": 1,
-      "at": "2026-12-08T00:21:10"
+      "at": "2026-12-08T13:39:37"
     },
     "pau": {
       "ok": true,
       "scanned": 4,
       "found": 1,
-      "at": "2026-12-08T00:21:11"
+      "at": "2026-12-08T13:39:38"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 70,
+      "scanned": 73,
       "found": 6,
-      "at": "2026-12-08T00:21:11"
+      "at": "2026-12-08T13:39:38"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 51,
+      "scanned": 59,
       "found": 5,
-      "at": "2026-12-08T00:21:12"
+      "at": "2026-12-08T13:39:38"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 63,
-      "found": 1,
-      "at": "2026-12-08T00:21:12"
+      "scanned": 61,
+      "found": 3,
+      "at": "2026-12-08T13:39:39"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 74,
       "found": 0,
-      "at": "2026-12-08T00:21:13"
+      "at": "2026-12-08T13:39:40"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 10,
       "found": 0,
-      "at": "2026-12-08T00:21:13"
+      "at": "2026-12-08T13:39:40"
     }
   }
 }
