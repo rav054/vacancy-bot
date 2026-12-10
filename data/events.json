@@ -1,36 +1,12 @@
 {
-  "generated": "2026-12-10T01:19:18",
+  "generated": "2026-12-10T17:13:29",
   "events": [
     {
-      "kind": "deadline",
-      "id": "iiss-bhopal-89c0e192c8fa",
-      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
-      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
-      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
-      "apply_page": "https://iiss.res.in/recruitment.php",
-      "days_left": 1,
-      "last_date": "2026-12-11",
-      "threshold": 1,
-      "urgency": "critical"
-    },
-    {
       "kind": "new",
-      "id": "kvk-projects-news-33b313d753a7",
-      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
-      "title": "IIM Shillong Young Professional Recruitment 2026: 5 Posts, Apply Online",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1BTSm0yYUxlREtDMU9USk80LXdrSHdCay03WUxWaFRkLThjM0JtcEI1VUU0VlBYZnIyaDIwc1VHN2V4dGpDS3k5cm5weUlQUGlIZ3VaTDdkSnlOWHpKakZ4ODdQbFdzZld2b1Vhc1JsZ2dha25TQzI1QjNmNzktODVnY0VHdl9OMW9ISHZ3VnJ6X0dLR09kdnBR?oc=5",
-      "apply_page": "https://icar.org.in/",
-      "days_left": null,
-      "last_date": null,
-      "via_news": true,
-      "urgency": "new"
-    },
-    {
-      "kind": "new",
-      "id": "professor-news-7691d4bb68fa",
+      "id": "professor-news-6c13ae5cba3a",
       "org": "Professor / Assistant Professor (Soil Science & Agri)",
-      "title": "Utkal University Assistant Professor Recruitment 2026: Walk-in",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObl85TFBZUk55MWNvVkttNFpqQ1FWNnRMNXYtaEVqRXB6WmxaTTI3RktWRUlVdnVscTJ6bDZqVU9EN1N5ajAwT052ZTdzdUJlcDBnc3MxckxxUzhGUzVXOHc3a0dMeEtTamV2M1BRQTlNM241NkNMUV9BZmg4bFdnV25ISFFNVlN4WURmSi1oTjRWSXBpcjdPeDhaZFZHOWJ2?oc=5",
+      "title": "DTU Assistant Professor Recruitment 2026, 219 Posts, Application Closed",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2w0Z2FaT0lnTE50Y3VUQTV5TFY4djFMWHlqalRDSDQ4V2REaEx0RzlzWks1RnkxNUlzRURETjJzVnVuN0pHQ3RndVZkSDZLRk52aEs1bVV3aTltUnVaNEU2Mm9OdGVUbzd6RkF1SkRSYnFPeUc0V0szbVBzcUpnMnUzTUYtRmx4c2FkYWVyLWM4MlNk?oc=5",
       "apply_page": "https://www.ugc.gov.in/",
       "days_left": null,
       "last_date": null,
