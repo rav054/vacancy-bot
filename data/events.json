@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-10T17:13:29",
+  "generated": "2026-12-11T04:11:17",
   "events": [
     {
-      "kind": "new",
-      "id": "professor-news-6c13ae5cba3a",
-      "org": "Professor / Assistant Professor (Soil Science & Agri)",
-      "title": "DTU Assistant Professor Recruitment 2026, 219 Posts, Application Closed",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2w0Z2FaT0lnTE50Y3VUQTV5TFY4djFMWHlqalRDSDQ4V2REaEx0RzlzWks1RnkxNUlzRURETjJzVnVuN0pHQ3RndVZkSDZLRk52aEs1bVV3aTltUnVaNEU2Mm9OdGVUbzd6RkF1SkRSYnFPeUc0V0szbVBzcUpnMnUzTUYtRmx4c2FkYWVyLWM4MlNk?oc=5",
-      "apply_page": "https://www.ugc.gov.in/",
-      "days_left": null,
-      "last_date": null,
-      "via_news": true,
-      "urgency": "new"
+      "kind": "deadline",
+      "id": "iiss-bhopal-89c0e192c8fa",
+      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
+      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
+      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
+      "apply_page": "https://iiss.res.in/recruitment.php",
+      "days_left": 0,
+      "last_date": "2026-12-11",
+      "threshold": 0,
+      "urgency": "critical"
     }
   ]
 }
