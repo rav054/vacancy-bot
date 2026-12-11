@@ -1,17 +1,29 @@
 {
-  "generated": "2026-12-11T04:11:17",
+  "generated": "2026-12-11T18:38:02",
   "events": [
     {
-      "kind": "deadline",
-      "id": "iiss-bhopal-89c0e192c8fa",
-      "org": "ICAR-IISS Bhopal (Indian Institute of Soil Science)",
-      "title": "Walk in Interview for SRF & YP-II on 9 & 11 Dec 2026",
-      "url": "https://iiss.res.in/Recruitment/2026/181126B.pdf",
-      "apply_page": "https://iiss.res.in/recruitment.php",
-      "days_left": 0,
-      "last_date": "2026-12-11",
-      "threshold": 0,
-      "urgency": "critical"
+      "kind": "new",
+      "id": "iffco-news-7a4680b14e81",
+      "org": "IFFCO (Agriculture Graduate Trainee)",
+      "title": "IFFCO Management Trainee Recruitment 2026 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUpuWFlwS1I5VWMtT01LZzBBdHN4aEp6WkJaOFRSNXQ2YzdLNXh0T1AxQ1ZEQy1RVGNQT3pXNG42ZzNaR1ZFZEROazV1c19Ia2loMi03TTg3LUtiQUdFUUgweFRZNF96YmRQeE5LeHRLRXQzV0FpS2N4ZTZ0UWJxT2djQXRMa2tJOTFOcURxXzRZbHpPSHk1QVMxZ2xVX2gxUGc?oc=5",
+      "apply_page": "https://careers.iffco-recruitments.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "professor-news-83499c603c4c",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "title": "IIIDEM Recruitment 2026 – Apply Online for 6 Assistant Professor and Professor cum Dean Posts",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2xhWGszeUJlWW9LREJpMXQ0Xzc0QjBNZFFvci0zajktd2ZfYjlpbFdxNWZLRnE3azA2dXNSNnJtUm5ETEdFeWZ3bFRBRXhTVVBjazNfM2VHUm1NQ296aHFYbEhUbFNrWVJTaHZ3MC1RZ2dCWnZsbGo2MnBEQXBqbUhibmE1UDVHVzl5ZUZPc1VFSkVERGE2SnVKLTJWUHllSURoMWVNR2VETVFoaDlpcmpJNGM3LTY2Mm9uRWt6Y1RGVVgwRl9meDdUczlUWk01N29J?oc=5",
+      "apply_page": "https://www.ugc.gov.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
     }
   ]
 }

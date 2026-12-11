@@ -2707,199 +2707,263 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-11",
       "enriched": true
+    },
+    "iffco-news-7a4680b14e81": {
+      "title": "IFFCO Management Trainee Recruitment 2026 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUpuWFlwS1I5VWMtT01LZzBBdHN4aEp6WkJaOFRSNXQ2YzdLNXh0T1AxQ1ZEQy1RVGNQT3pXNG42ZzNaR1ZFZEROazV1c19Ia2loMi03TTg3LUtiQUdFUUgweFRZNF96YmRQeE5LeHRLRXQzV0FpS2N4ZTZ0UWJxT2djQXRMa2tJOTFOcURxXzRZbHpPSHk1QVMxZ2xVX2gxUGc?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-11",
+      "via_news": true,
+      "context": "IFFCO Management Trainee Recruitment 2026 – Apply Online  (FreeJobAlert.Com)",
+      "id": "iffco-news-7a4680b14e81",
+      "source_id": "iffco-news",
+      "org": "IFFCO (Agriculture Graduate Trainee)",
+      "category": "psu",
+      "apply_page": "https://careers.iffco-recruitments.in/",
+      "checklist": "iffco",
+      "score": 5,
+      "matched": [
+        "management trainee",
+        "trainee",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "enriched": true
+    },
+    "professor-news-83499c603c4c": {
+      "title": "IIIDEM Recruitment 2026 – Apply Online for 6 Assistant Professor and Professor cum Dean Posts",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2xhWGszeUJlWW9LREJpMXQ0Xzc0QjBNZFFvci0zajktd2ZfYjlpbFdxNWZLRnE3azA2dXNSNnJtUm5ETEdFeWZ3bFRBRXhTVVBjazNfM2VHUm1NQ296aHFYbEhUbFNrWVJTaHZ3MC1RZ2dCWnZsbGo2MnBEQXBqbUhibmE1UDVHVzl5ZUZPc1VFSkVERGE2SnVKLTJWUHllSURoMWVNR2VETVFoaDlpcmpJNGM3LTY2Mm9uRWt6Y1RGVVgwRl9meDdUczlUWk01N29J?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-11-24",
+      "via_news": true,
+      "context": "IIIDEM Recruitment 2026 – Apply Online for 6 Assistant Professor and Professor cum Dean Posts  (FreeJobAlert.Com)",
+      "id": "professor-news-83499c603c4c",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-11T04:11:17",
-    "new_count": 0,
-    "event_count": 1
+    "last_run": "2026-12-11T18:38:02",
+    "new_count": 2,
+    "event_count": 2
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-11T04:09:03"
+      "at": "2026-12-11T18:35:38"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-11T04:09:04"
+      "at": "2026-12-11T18:35:40"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-11T04:09:05"
+      "at": "2026-12-11T18:35:41"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-11T04:09:09"
+      "at": "2026-12-11T18:35:47"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-11T04:09:10"
+      "at": "2026-12-11T18:35:47"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-11T04:09:12"
+      "at": "2026-12-11T18:35:52"
     },
     "icar-soil-news": {
       "ok": true,
       "scanned": 9,
       "found": 1,
-      "at": "2026-12-11T04:09:12"
+      "at": "2026-12-11T18:35:52"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 59,
       "found": 3,
-      "at": "2026-12-11T04:09:13"
+      "at": "2026-12-11T18:35:52"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 88,
+      "scanned": 83,
       "found": 5,
-      "at": "2026-12-11T04:09:13"
+      "at": "2026-12-11T18:35:53"
     },
     "ibps": {
       "ok": true,
       "scanned": 10,
       "found": 2,
-      "at": "2026-12-11T04:09:15"
+      "at": "2026-12-11T18:35:55"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-11T04:10:56"
+      "at": "2026-12-11T18:37:40"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 24,
+      "scanned": 21,
       "found": 0,
-      "at": "2026-12-11T04:10:56"
+      "at": "2026-12-11T18:37:41"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 9,
       "found": 0,
-      "at": "2026-12-11T04:10:57"
+      "at": "2026-12-11T18:37:41"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 67,
-      "found": 0,
-      "at": "2026-12-11T04:10:57"
+      "scanned": 63,
+      "found": 1,
+      "at": "2026-12-11T18:37:41"
     },
     "fert-psu-news": {
       "ok": true,
       "scanned": 76,
       "found": 1,
-      "at": "2026-12-11T04:10:58"
+      "at": "2026-12-11T18:37:42"
     },
     "fci-cwc-news": {
       "ok": true,
       "scanned": 56,
       "found": 0,
-      "at": "2026-12-11T04:10:58"
+      "at": "2026-12-11T18:37:42"
     },
     "dairy-coop-news": {
       "ok": true,
-      "scanned": 6,
+      "scanned": 7,
       "found": 0,
-      "at": "2026-12-11T04:10:58"
+      "at": "2026-12-11T18:37:43"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 69,
       "found": 1,
-      "at": "2026-12-11T04:10:59"
+      "at": "2026-12-11T18:37:43"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-11T04:11:09"
+      "at": "2026-12-11T18:37:53"
     },
     "central-agri-news": {
       "ok": true,
       "scanned": 51,
       "found": 0,
-      "at": "2026-12-11T04:11:10"
+      "at": "2026-12-11T18:37:54"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 68,
+      "scanned": 66,
       "found": 0,
-      "at": "2026-12-11T04:11:10"
+      "at": "2026-12-11T18:37:54"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 68,
+      "scanned": 71,
       "found": 0,
-      "at": "2026-12-11T04:11:11"
+      "at": "2026-12-11T18:37:55"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 7,
+      "scanned": 8,
       "found": 0,
-      "at": "2026-12-11T04:11:11"
+      "at": "2026-12-11T18:37:55"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 60,
+      "scanned": 61,
       "found": 0,
-      "at": "2026-12-11T04:11:11"
+      "at": "2026-12-11T18:37:55"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 3,
       "found": 1,
-      "at": "2026-12-11T04:11:11"
+      "at": "2026-12-11T18:37:56"
     },
     "pau": {
       "ok": true,
-      "scanned": 4,
+      "scanned": 5,
       "found": 1,
-      "at": "2026-12-11T04:11:13"
+      "at": "2026-12-11T18:37:58"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 71,
+      "scanned": 62,
       "found": 6,
-      "at": "2026-12-11T04:11:14"
+      "at": "2026-12-11T18:37:58"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 48,
       "found": 6,
-      "at": "2026-12-11T04:11:14"
+      "at": "2026-12-11T18:37:58"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 77,
-      "found": 3,
-      "at": "2026-12-11T04:11:15"
+      "scanned": 73,
+      "found": 2,
+      "at": "2026-12-11T18:37:59"
     },
     "private-agri-news": {
       "ok": true,
-      "scanned": 75,
+      "scanned": 74,
       "found": 0,
-      "at": "2026-12-11T04:11:15"
+      "at": "2026-12-11T18:38:00"
     },
     "cgiar-news": {
       "ok": true,
-      "scanned": 8,
+      "scanned": 9,
       "found": 0,
-      "at": "2026-12-11T04:11:16"
+      "at": "2026-12-11T18:38:00"
     }
   }
 }
