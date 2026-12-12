@@ -161,7 +161,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "icar-news-c883e48c57b1": {
@@ -192,7 +192,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "kvk-projects-news-d1c1f6750fdf": {
@@ -224,7 +224,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "kvk-projects-news-0b346ec60c87": {
@@ -286,7 +286,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "ibps-a350ecb46cf8": {
@@ -402,38 +402,6 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-16"
     },
-    "state-agri-dept-news-73144fed70a0": {
-      "title": "Krishi Vibhag Nai Bharti 2026 Agriculture Department Recruitment 2026",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pTmxfeE04QWcwNWtqSEVyMTI0SlhwR0h6TTJPeERRWDBqT3ZuVUlUWG9xWVlMX0kycllidUFTY2VSQQ?oc=5",
-      "advt_no": "",
-      "location": "",
-      "opening_date": null,
-      "last_date": null,
-      "published": "2026-10-27",
-      "via_news": true,
-      "context": "Krishi Vibhag Nai Bharti 2026 | Agriculture Department Recruitment 2026  (YouTube)",
-      "id": "state-agri-dept-news-73144fed70a0",
-      "source_id": "state-agri-dept-news",
-      "org": "State agriculture departments & boards",
-      "category": "state",
-      "apply_page": "https://agriwelfare.gov.in/",
-      "checklist": "state-psc",
-      "score": 8,
-      "matched": [
-        "krishi",
-        "agriculture",
-        "recruitment"
-      ],
-      "applied": false,
-      "dismissed": false,
-      "deadline_override": null,
-      "notes": "",
-      "notified": [],
-      "checked_items": [],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
-      "enriched": true
-    },
     "professor-news-7cafc9064aed": {
       "title": "AAU Assistant Professor Recruitment 2026 Notification Out - Apply Online for 60 Posts",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0NVVm5FQ0l3TTJjdkxGaks5M1ExdVhiTjd1LUljdHdMTTJfS3BBOGZWM2U4VHlkTGJFYktaVkRISGNSMTJVd1RfVVpBNWdIZWd3VE5LblhMVm1IYXBDOWRWTHQ4R3gzemZvQ2xENERKTzR4NTJJamY0RnVkRzhxNGlXZGEzQ0FIMXk2QW9XTUtJcDJNMDVVdkFRWC00a3VGSHRXaC1qeUNFbV9ib3NCbzdR?oc=5",
@@ -496,7 +464,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-74e0b25b75f1": {
@@ -561,7 +529,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-dcb91ce15f2b": {
@@ -593,7 +561,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "sau-news-058ee353478d": {
@@ -626,7 +594,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "sau-news-c8cfe42dd343": {
@@ -657,7 +625,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "sau-news-42ae14933357": {
@@ -719,7 +687,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-c72818b64adc": {
@@ -848,7 +816,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     "iiss-bhopal-0a89852c85bb": {
       "title": "Walk in Interview for JRF post on 27 Nov 2026",
@@ -882,7 +850,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     "icar-soil-news-f731a12137ec": {
       "title": "PAU Junior Field/Lab Helper (Soil Science) Recruitment 2026 – Apply Offline",
@@ -1075,38 +1043,6 @@
       "last_seen": "2026-11-27",
       "enriched": true
     },
-    "professor-news-d65d2a6b1f45": {
-      "title": "Bhagini Nivedita College Assistant Professor Recruitment 2026: Walk-in for 2 Posts",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVVfSzFiQ0dWZm9IdnJrOVpNeWlickJlS29XcDhjV3FSN3kxT0VfQWpxdGljRjhsTDcwNHlYMzZhcm5vVzBBc0VpMkI1ZnpWeWJmLTAtd3BzMGpzaTJydnA0RFlxMDlDbldPQzZ3alFiVE5GV3RQa2xHVjJJd1RfMHAyOVJETEZXLWM0U3NTRQ?oc=5",
-      "advt_no": "",
-      "location": "",
-      "opening_date": null,
-      "last_date": null,
-      "published": "2026-10-27",
-      "via_news": true,
-      "context": "Bhagini Nivedita College Assistant Professor Recruitment 2026: Walk-in for 2 Posts  (FreeJobAlert.Com)",
-      "id": "professor-news-d65d2a6b1f45",
-      "source_id": "professor-news",
-      "org": "Professor / Assistant Professor (Soil Science & Agri)",
-      "category": "academia",
-      "apply_page": "https://www.ugc.gov.in/",
-      "checklist": "professor",
-      "score": 7,
-      "matched": [
-        "assistant professor",
-        "professor",
-        "recruitment"
-      ],
-      "applied": false,
-      "dismissed": false,
-      "deadline_override": null,
-      "notes": "",
-      "notified": [],
-      "checked_items": [],
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-22",
-      "enriched": true
-    },
     "professor-news-64b4f242f126": {
       "title": "AIIMS Jammu Faculty Recruitment 2026 – Apply Online for 76 Professor, Assistant Professor and More Posts",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWU5MeUZibG1BeUVPMWdOb3dpWHlVQ0ZDLU9MTTlTR1c5cl9RQUhYb20yZEJvUlR2SW9GSFl0TWxHUHNZOHZ1UTFDNllqcDFBOTA0cFFZVFlzZm5QVERiSld5b01qdmM0ZmlmT0VNVlFmS2w5bTZoMjJmdlN4VkZiRjVsdXpDTFRGa2ZpQjE2WVhQT0c0MG9MeHd3cHVXX0lCYjV0djN2bGsxQl9UZVZYQ3gxYUZ6Y1dGM0dpT1VsX2RKTFR0UVpWV2NsNWsxczFwUVdIUVVtZU1VbWdROE5yMQ?oc=5",
@@ -1199,7 +1135,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "sau-news-deceee853219": {
@@ -1230,7 +1166,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "kvk-projects-news-50e25366b18e": {
@@ -1607,7 +1543,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "fellowship-news-39fbfb85fb4f": {
@@ -1638,7 +1574,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "fellowship-news-a88be5334334": {
@@ -1700,7 +1636,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "icar-news-79d94ffa8e7b": {
@@ -1828,7 +1764,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "upsc-news-043af6f65adf": {
@@ -1860,7 +1796,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-e7613496bd13": {
@@ -1892,7 +1828,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "kvk-projects-news-12b9930bf7ba": {
@@ -1953,7 +1889,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     "kvk-projects-news-8feb3758088e": {
       "title": "KVK Haveri Senior Research Fellow (on temporary basis) Recruitment 2026: Walk-in",
@@ -1983,7 +1919,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "state-agri-dept-news-1eeabfbfb721": {
@@ -2014,7 +1950,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "icar-news-68834c1e9d9b": {
@@ -2077,7 +2013,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     "fellowship-news-a42e724bda52": {
       "title": "NIT Warangal Junior Research Fellow (ECE) Recruitment 2026 – Apply Online",
@@ -2137,7 +2073,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "icar-news-d9228b3c0c1e": {
@@ -2294,7 +2230,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "sau-news-4583885c1524": {
@@ -2420,7 +2356,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "fellowship-news-dfea457ed627": {
@@ -2578,7 +2514,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-ae3661c09925": {
@@ -2737,7 +2673,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-83499c603c4c": {
@@ -2771,10 +2707,73 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "enriched": true
+    },
+    "professor-news-0d923a676b13": {
+      "title": "SRCASW Assistant Professor (Guest Faculty) Recruitment 2026: Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUVxelEwakxybUJrREpHS1paZW9fZEFxSzAwVmpFamRxajk5MWFpQV9malQxS1MyZmg1Q0xORk5WOE45dDAzSzlPRlRlMF90OEpnNWdvSWdqQ3RSNm41NHlfRVdtTkYtbC1XdS1NNGc2SE4zOGF5cnlFU2ZoQnNNSUt6ZW1wRXB6STB2TzE2bWRWUnNKMlpSUXR5YU8xSnpPX2xZTkFn?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-11",
+      "via_news": true,
+      "context": "SRCASW Assistant Professor (Guest Faculty) Recruitment 2026: Apply Online  (FreeJobAlert.Com)",
+      "id": "professor-news-0d923a676b13",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "enriched": true
+    },
+    "professor-news-033884d5f832": {
+      "title": "SI-MET Recruitment 2026 – Apply Offline for 4 Professor and Nursing Professor Posts",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWI3RmUxcXNSdFV2VTdhR0RmVUNRZlp2SW1qRUhTdmlKRFBPd1ZmMkVteDBocGFxbHNHSFYxWHRoVzJxRTRzZ0RTVkxGcVZibURRNE90VFBDZlMxQjFmeHhXenR4WS1TS2dIMk5FSWFGa1ZmV1Bvbm0xVk0tV25lYV9BamZHNGpMcHdKUHNXWk5WRGIwVkFrYndOd3RFZVB3RENR?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-11",
+      "via_news": true,
+      "context": "SI-MET Recruitment 2026 – Apply Offline for 4 Professor and Nursing Professor Posts  (FreeJobAlert.Com)",
+      "id": "professor-news-033884d5f832",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 4,
+      "matched": [
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-11T18:38:02",
+    "last_run": "2026-12-12T03:59:40",
     "new_count": 2,
     "event_count": 2
   },
@@ -2783,187 +2782,187 @@
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-11T18:35:38"
+      "at": "2026-12-12T03:57:14"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-11T18:35:40"
+      "at": "2026-12-12T03:57:16"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-11T18:35:41"
+      "at": "2026-12-12T03:57:18"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-11T18:35:47"
+      "at": "2026-12-12T03:57:22"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-11T18:35:47"
+      "at": "2026-12-12T03:57:23"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-11T18:35:52"
+      "at": "2026-12-12T03:57:28"
     },
     "icar-soil-news": {
       "ok": true,
       "scanned": 9,
       "found": 1,
-      "at": "2026-12-11T18:35:52"
+      "at": "2026-12-12T03:57:28"
     },
     "icar-news": {
       "ok": true,
       "scanned": 59,
       "found": 3,
-      "at": "2026-12-11T18:35:52"
+      "at": "2026-12-12T03:57:29"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 83,
+      "scanned": 84,
       "found": 5,
-      "at": "2026-12-11T18:35:53"
+      "at": "2026-12-12T03:57:29"
     },
     "ibps": {
       "ok": true,
-      "scanned": 10,
-      "found": 2,
-      "at": "2026-12-11T18:35:55"
+      "scanned": 8,
+      "found": 1,
+      "at": "2026-12-12T03:57:33"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-11T18:37:40"
+      "at": "2026-12-12T03:59:19"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 21,
+      "scanned": 20,
       "found": 0,
-      "at": "2026-12-11T18:37:41"
+      "at": "2026-12-12T03:59:19"
     },
     "bank-agri-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "found": 0,
-      "at": "2026-12-11T18:37:41"
+      "at": "2026-12-12T03:59:20"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 63,
+      "scanned": 64,
       "found": 1,
-      "at": "2026-12-11T18:37:41"
+      "at": "2026-12-12T03:59:20"
     },
     "fert-psu-news": {
       "ok": true,
       "scanned": 76,
       "found": 1,
-      "at": "2026-12-11T18:37:42"
+      "at": "2026-12-12T03:59:21"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 56,
+      "scanned": 57,
       "found": 0,
-      "at": "2026-12-11T18:37:42"
+      "at": "2026-12-12T03:59:21"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 7,
       "found": 0,
-      "at": "2026-12-11T18:37:43"
+      "at": "2026-12-12T03:59:22"
     },
     "upsc-news": {
       "ok": true,
       "scanned": 69,
       "found": 1,
-      "at": "2026-12-11T18:37:43"
+      "at": "2026-12-12T03:59:22"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-11T18:37:53"
+      "at": "2026-12-12T03:59:33"
     },
     "central-agri-news": {
       "ok": true,
       "scanned": 51,
       "found": 0,
-      "at": "2026-12-11T18:37:54"
+      "at": "2026-12-12T03:59:33"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 66,
+      "scanned": 67,
       "found": 0,
-      "at": "2026-12-11T18:37:54"
+      "at": "2026-12-12T03:59:34"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 71,
+      "scanned": 72,
       "found": 0,
-      "at": "2026-12-11T18:37:55"
+      "at": "2026-12-12T03:59:34"
     },
     "up-agri-news": {
       "ok": true,
       "scanned": 8,
       "found": 0,
-      "at": "2026-12-11T18:37:55"
+      "at": "2026-12-12T03:59:34"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 61,
+      "scanned": 60,
       "found": 0,
-      "at": "2026-12-11T18:37:55"
+      "at": "2026-12-12T03:59:35"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 3,
       "found": 1,
-      "at": "2026-12-11T18:37:56"
+      "at": "2026-12-12T03:59:35"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-11T18:37:58"
+      "at": "2026-12-12T03:59:37"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 62,
+      "scanned": 64,
       "found": 6,
-      "at": "2026-12-11T18:37:58"
+      "at": "2026-12-12T03:59:37"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 48,
+      "scanned": 55,
       "found": 6,
-      "at": "2026-12-11T18:37:58"
+      "at": "2026-12-12T03:59:37"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 73,
-      "found": 2,
-      "at": "2026-12-11T18:37:59"
+      "scanned": 67,
+      "found": 1,
+      "at": "2026-12-12T03:59:38"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 74,
       "found": 0,
-      "at": "2026-12-11T18:38:00"
+      "at": "2026-12-12T03:59:38"
     },
     "cgiar-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "found": 0,
-      "at": "2026-12-11T18:38:00"
+      "at": "2026-12-12T03:59:39"
     }
   }
 }
