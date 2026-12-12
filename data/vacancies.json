@@ -911,7 +911,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-55f7ccc30e84": {
@@ -2705,7 +2705,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "enriched": true
     },
     "professor-news-0d923a676b13": {
@@ -2770,10 +2770,73 @@
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
       "enriched": true
+    },
+    "icar-news-d286370284bd": {
+      "title": "ASRB ICAR Technical Assistant Vacancy 2026: T-3, T-4 and Category-Wise Posts",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGJSdDhhMXhEWG53RjU3aE1SdzBXZUtGOVpvWjkxRUhNZXRJdjFtZmd4ekdhcjk5UTB5WVBsNk5VbFZ3UWhMVFZ4MzUyX04tOG9RMDNSeVp3NjZkUmYzckJ3QWJFczJIU1E5Zy0wRTBUelNVRjNsT2R2Y3ZtbUhXZw?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-12",
+      "via_news": true,
+      "context": "ASRB ICAR Technical Assistant Vacancy 2026: T-3, T-4 and Category-Wise Posts  (PW)",
+      "id": "icar-news-d286370284bd",
+      "source_id": "icar-news",
+      "org": "ICAR institutes & Agricultural Universities",
+      "category": "research",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "professor",
+      "score": 4,
+      "matched": [
+        "technical assistant",
+        "vacancy"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "enriched": true
+    },
+    "professor-news-d47fa3e6513c": {
+      "title": "ESIC Medical College & Hospital Ahmedabad Recruitment 2026 – Walkin for 66 Professor, Associate Professor and More Posts",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOX3JJcDFpdnZKcy1RZzM3MjFCel9EQ2lCdFJMZ3ZuR1JONnp1eG80aEY1M3JxdHBEUjk5dFhHODhQYk1uVHFrT2tlaTJhOGtuTDMyRGRNQThCNDg4dkpTYW1WeG95UUhRa0xyZ2NOcGowb2FWTHIwc1BwdXIydlU5OVh0ZlJjWmt1Q2RIbkE1b2pjYlA3bWFPOE5GQ21hemdFajM4b1R2MS1fWjhzOGthLVlxMTgyN09iNDR0a0FLRVAzTXI1SlZ1SHZGR2E5TXdfZUljWTRvTGtyaVZOVGFhcUlLc010OWxBNzdwQ3ZybUJ1NWc4d0Z3Sg?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-11-18",
+      "via_news": true,
+      "context": "ESIC Medical College & Hospital Ahmedabad Recruitment 2026 – Walkin for 66 Professor, Associate Professor and More Posts  (FreeJobAlert.Com)",
+      "id": "professor-news-d47fa3e6513c",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "associate professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-12T03:59:40",
+    "last_run": "2026-12-12T17:17:02",
     "new_count": 2,
     "event_count": 2
   },
@@ -2782,187 +2845,187 @@
       "ok": true,
       "scanned": 112,
       "found": 0,
-      "at": "2026-12-12T03:57:14"
+      "at": "2026-12-12T17:14:41"
     },
     "nrsc": {
       "ok": true,
       "scanned": 23,
       "found": 0,
-      "at": "2026-12-12T03:57:16"
+      "at": "2026-12-12T17:14:42"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-12T03:57:18"
+      "at": "2026-12-12T17:14:44"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-12T03:57:22"
+      "at": "2026-12-12T17:14:46"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-12T03:57:23"
+      "at": "2026-12-12T17:14:46"
     },
     "iari": {
       "ok": true,
       "scanned": 1,
       "found": 1,
-      "at": "2026-12-12T03:57:28"
+      "at": "2026-12-12T17:14:50"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 8,
       "found": 1,
-      "at": "2026-12-12T03:57:28"
+      "at": "2026-12-12T17:14:51"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 59,
-      "found": 3,
-      "at": "2026-12-12T03:57:29"
+      "scanned": 55,
+      "found": 4,
+      "at": "2026-12-12T17:14:51"
     },
     "kvk-projects-news": {
       "ok": true,
       "scanned": 84,
-      "found": 5,
-      "at": "2026-12-12T03:57:29"
+      "found": 4,
+      "at": "2026-12-12T17:14:52"
     },
     "ibps": {
       "ok": true,
       "scanned": 8,
       "found": 1,
-      "at": "2026-12-12T03:57:33"
+      "at": "2026-12-12T17:14:56"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-12T03:59:19"
+      "at": "2026-12-12T17:16:40"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 20,
+      "scanned": 17,
       "found": 0,
-      "at": "2026-12-12T03:59:19"
+      "at": "2026-12-12T17:16:41"
     },
     "bank-agri-news": {
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "found": 0,
-      "at": "2026-12-12T03:59:20"
+      "at": "2026-12-12T17:16:41"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 64,
+      "scanned": 66,
       "found": 1,
-      "at": "2026-12-12T03:59:20"
+      "at": "2026-12-12T17:16:41"
     },
     "fert-psu-news": {
       "ok": true,
       "scanned": 76,
       "found": 1,
-      "at": "2026-12-12T03:59:21"
+      "at": "2026-12-12T17:16:42"
     },
     "fci-cwc-news": {
       "ok": true,
       "scanned": 57,
       "found": 0,
-      "at": "2026-12-12T03:59:21"
+      "at": "2026-12-12T17:16:42"
     },
     "dairy-coop-news": {
       "ok": true,
-      "scanned": 7,
+      "scanned": 6,
       "found": 0,
-      "at": "2026-12-12T03:59:22"
+      "at": "2026-12-12T17:16:43"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 69,
+      "scanned": 70,
       "found": 1,
-      "at": "2026-12-12T03:59:22"
+      "at": "2026-12-12T17:16:43"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-12T03:59:33"
+      "at": "2026-12-12T17:16:54"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 51,
+      "scanned": 50,
       "found": 0,
-      "at": "2026-12-12T03:59:33"
+      "at": "2026-12-12T17:16:54"
     },
     "forest-soil-news": {
       "ok": true,
       "scanned": 67,
-      "found": 0,
-      "at": "2026-12-12T03:59:34"
+      "found": 1,
+      "at": "2026-12-12T17:16:55"
     },
     "upsssc-news": {
       "ok": true,
       "scanned": 72,
       "found": 0,
-      "at": "2026-12-12T03:59:34"
+      "at": "2026-12-12T17:16:55"
     },
     "up-agri-news": {
       "ok": true,
       "scanned": 8,
       "found": 0,
-      "at": "2026-12-12T03:59:34"
+      "at": "2026-12-12T17:16:56"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 60,
+      "scanned": 61,
       "found": 0,
-      "at": "2026-12-12T03:59:35"
+      "at": "2026-12-12T17:16:56"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 3,
       "found": 1,
-      "at": "2026-12-12T03:59:35"
+      "at": "2026-12-12T17:16:56"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-12T03:59:37"
+      "at": "2026-12-12T17:16:58"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 64,
+      "scanned": 65,
       "found": 6,
-      "at": "2026-12-12T03:59:37"
+      "at": "2026-12-12T17:16:59"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 60,
       "found": 6,
-      "at": "2026-12-12T03:59:37"
+      "at": "2026-12-12T17:16:59"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 67,
+      "scanned": 62,
       "found": 1,
-      "at": "2026-12-12T03:59:38"
+      "at": "2026-12-12T17:16:59"
     },
     "private-agri-news": {
       "ok": true,
-      "scanned": 74,
+      "scanned": 76,
       "found": 0,
-      "at": "2026-12-12T03:59:38"
+      "at": "2026-12-12T17:17:00"
     },
     "cgiar-news": {
       "ok": true,
-      "scanned": 10,
+      "scanned": 9,
       "found": 0,
-      "at": "2026-12-12T03:59:39"
+      "at": "2026-12-12T17:17:00"
     }
   }
 }
