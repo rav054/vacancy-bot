@@ -1,4 +1,53 @@
 {
-  "generated": "2026-12-18T08:54:35",
-  "events": []
+  "generated": "2026-12-18T16:39:27",
+  "events": [
+    {
+      "kind": "new",
+      "id": "icar-soil-news-6d7cc9f0eae6",
+      "org": "ICAR soil & land-resource institutes",
+      "title": "ICAR-IISS Young Professional-II Recruitment 2026: Walk-in for 2 Posts",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRm9aYzVreWN4RjJXM2l2OWlTbEE5bmV3TEJWSHNxWnJIVWJWOVRNcWVscFpBVU5LZTJsY2NxVkJQcXYycTBLQVFmanM3Ny1aTk9qRUJBbmFsdllKd1dkYXdzTzVmampKdThGN0J2T3RaUGtSMm1YQnhJOVExR0hYWmdOTUJ3NFNFTjl1cGU4aEpuTG15Q2dwYnFn?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "kvk-projects-news-c5e3384011e2",
+      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
+      "title": "KVK South Scientist Recruitment 2026 – Walkin",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnlmaFY5OWpqZjg4RmpQMHR2SFdxU1BYQl9XU3c3T0JzMTQ3aldYSGQ5dWkwMmJqdVhTX0Y4UzJoVV90SHFLNFZjcEtxeG03V2VqZ2psT1V2Wm5aVFlORUtNVVdEYWlEdkowbmUteTRRbHhrSGRmMTlsZnU5TFVJY3JRbDhxYjZUZjN0TU1FQUFsWW5sVjNyc3RPZWxhUQ?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "professor-news-7751dba57f92",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "title": "GSVM Medical College Faculty Recruitment 2026 – Walk-in for 133 Professor, Associate Professor & Other Posts",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZDc5MnBjUnpnN2Jja1hTWmFtOWQzSnY4RWhwTE5OeVcxY09vV014S0VQYV8tOTY2WTU5djFsN3laa1dDZkJfd3pZa19kSkt4VWFrLVN5NTgtLVBpcHNYeHlEU0ZibFA0T0JQZ0hrMVlUQTQtc2RGaTltQ3cwSmJ2S0pXUWthOHpnb0FMX2lNVjZ3VlFmTV9zdk9UWFdmV2Vpd0tpX29CQkI5UHB5Y2doczNYMXFFZXI1dm1HaVd1bGdmMGtmNGxTajhUNVdNZmJGeU1sTENHeVNMUm00c2xDb1BVSQ?oc=5",
+      "apply_page": "https://www.ugc.gov.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "fellowship-news-2b25b1b93fc6",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "title": "COEP Tech Junior Research Fellow (JRF) Recruitment 2026: Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVpKWGhiS0RXQzN0V2pCVEljWUxtWE51NWFvWFNPTmQ0aWJXSWJiMWdpRlZLOUlwUnliLWpQS3pJVEs1TW9Bc0t6blp3SEZHeEs2cjRhdHdMZk5QWW9KNEF3dl9OR2R5VVd6NUNjNXdLS21iOUxieTZaRDlTNzIxMloxRzkxbFByNFdRMU5TMzNEWk1aVDJMeEhZZGpzREN4?oc=5",
+      "apply_page": "https://csirhrdg.res.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    }
+  ]
 }
