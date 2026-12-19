@@ -495,7 +495,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "enriched": true
     },
     "professor-news-8336c1a98882": {
@@ -2460,7 +2460,7 @@
       "location": "",
       "opening_date": null,
       "last_date": null,
-      "published": "2026-12-12",
+      "published": "2026-12-14",
       "via_news": true,
       "context": "ASRB ICAR Technical Assistant Vacancy 2026: T-3, T-4 and Category-Wise Posts  (PW)",
       "id": "icar-news-d286370284bd",
@@ -3023,199 +3023,451 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "enriched": true
+    },
+    "kvk-projects-news-d722abcbe2e1": {
+      "title": "ICAR-IIHR CHES Senior Research Fellow Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOclAzN25YOGcxaDFydVR4Q3hXQWNoN09zZFNYbXc5U1NUVmNBWExRWUpJSG5xOUVtblpZTnBKNjh6dk5xMkV2amVfYUhxaXpoZU13R0U5R0tVRElqM1hxMXJrTU4xT2JpeXhFR1dFUzE1LTlPVzU5bThtalB0NUY5VkpmMmU0Qi0xUm1jeUxSM0hLYUN6ZXFvc0phaXZYQWdsYlE?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-11-05",
+      "via_news": true,
+      "context": "ICAR-IIHR CHES Senior Research Fellow Recruitment 2026 – Apply Offline  (FreeJobAlert.Com)",
+      "id": "kvk-projects-news-d722abcbe2e1",
+      "source_id": "kvk-projects-news",
+      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
+      "category": "research",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "icar",
+      "score": 4,
+      "matched": [
+        "senior research fellow",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "professor-news-8792f25645c1": {
+      "title": "CUSAT Assistant Professor (Computer Applications) Recruitment 2026 – Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2NUcGFwem9KTmZlNXdqM2R4V1BLTUhOT05XSG5aRjhBNVNiLWhLQzVWQ1hzUEJMSURFLTB2N0luUV9QRThDbUswVUlKTHg4a0pnVkd0TlpGMlZqT2hPdlY5T1QtTDZLbzNhUF9wUS1CNnppOG9YVGpXSVEwZkJneTk0WUtyRnZSN0tSZW44TDQwRDRvSnpudEdoLWVUckV6T2ZwalpVTVM2TlJ4OFBF?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-18",
+      "via_news": true,
+      "context": "CUSAT Assistant Professor (Computer Applications) Recruitment 2026 – Apply Online  (FreeJobAlert.Com)",
+      "id": "professor-news-8792f25645c1",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 7,
+      "matched": [
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "professor-news-23e5e8e87cd4": {
+      "title": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1pOVmVhQ1d6b3ZyNnZZdEFUVnp5S0cxeHpuZUZMQk9uUWRNanFWb0Ftc3lWZ0tOWlItNUpENldsM1A0cVZ4VDl5ZUVRYTJWWkI5NnNWUmxTenQwTFRGVWNieFROOU5VdUM3ek0tX1ZoWWRYV1Q5ZWV5MVhFZV9LM3p3?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-11-25",
+      "via_news": true,
+      "context": "CRSU Jind Teaching Recruitment 2026 Out - Apply Online for 68 Professor, Associate Professor and Assistant Professor Posts  (FreeJobAlert.Com)",
+      "id": "professor-news-23e5e8e87cd4",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 10,
+      "matched": [
+        "assistant professor",
+        "associate professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "sau-news-1db2927fec13": {
+      "title": "IIT (BHU) Invites Applications for Assistant Professor Posts in Law, Salary Up to ₹1.01 Lakh",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFdpZkZwVjV1bmRtUFIwSEhxQ0lSak9wOU9zVUx6eHBDUVdYTmpkWWctNmxpRktXdWJUb01iVUhLRHFkaGtNZkx3VVJPajFpQ09aZUw5cjFNdG11azZNeGk2RjYzNWp3cXFJMW9OR1UzNTBfWENpbGZsYjJTOUhHQ2IzSF9tcnA2M3Z2TFd1aElhczJDZHVPbjFoSXlfMXFicnpJekpUNlE3SVd2TGlOc0hOckVZY1RLZWdKMGpNV3hWb1dsTUh6TUU5ZWRzbjZlVEMzLWJ3?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-05",
+      "via_news": true,
+      "context": "IIT (BHU) Invites Applications for Assistant Professor Posts in Law, Salary Up to ₹1.01 Lakh  (Legal Maestros)",
+      "id": "sau-news-1db2927fec13",
+      "source_id": "sau-news",
+      "org": "State Agricultural Universities (teaching & scientist posts)",
+      "category": "academia",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "professor",
+      "score": 6,
+      "matched": [
+        "assistant professor",
+        "professor"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "sau-news-39b5f81c297c": {
+      "title": "ANGRAU Teaching Associate (Agronomy) Recruitment 2026 – Walk-in for 2 Posts",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObHBYdmp4cnZRN3VnSHZ0UmlQdjh5V3Nkcm5FcVpvQlRsT0U5dUhlbzZnUkUxbHB6bUlKVmV2VFlPY2hsTzJpZU43bkVHYlB0R2RsZG9jX3hOOWM5OEpxbzQ1Yk5DTVhtOXkwOUxaY1ltVW1ISjVjbjlkUFdGajhVekZCdEpsSWxHazFxSWtaMF9YcUFTdVBXREhjOHFkQQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-04",
+      "via_news": true,
+      "context": "ANGRAU Teaching Associate (Agronomy) Recruitment 2026 – Walk-in for 2 Posts  (FreeJobAlert.Com)",
+      "id": "sau-news-39b5f81c297c",
+      "source_id": "sau-news",
+      "org": "State Agricultural Universities (teaching & scientist posts)",
+      "category": "academia",
+      "apply_page": "https://icar.org.in/",
+      "checklist": "professor",
+      "score": 5,
+      "matched": [
+        "agronomy",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "fellowship-news-6663e6aaa09b": {
+      "title": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemVRM3JvVUk4elhEaHpOVUt0Zl9pVjNGbHVOOUZjU181SVpVNW1wWVNGcFgtaFF4TFdjSXdCOXZRWlJpcDQySXFWd0VwOEl0NWMxWDhfM3dmOTZ5NGxyU3VxMFpkVmhrQUN1a05ycnNYY2hneUNCLW1oaERwNUFicWlyTnpEWDRXVXVFVmkydEYwOTR2OXhGbDhvMVpPdVdnZXZ3T0hGUQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-12",
+      "via_news": true,
+      "context": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts  (FreeJobAlert.Com)",
+      "id": "fellowship-news-6663e6aaa09b",
+      "source_id": "fellowship-news",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "category": "fellowship",
+      "apply_page": "https://csirhrdg.res.in/",
+      "checklist": "fellowship",
+      "score": 4,
+      "matched": [
+        "senior research fellow",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "fellowship-news-a1d9749ed47a": {
+      "title": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV3gwTzIzRUtIa2pkcTBUQklJd1luV3FuMHY3cGxfc0dmR3FCNk1GRVZrZG9veHlYeklJdXJBTlRlTVBjNHByc20zWHE0bUNVcWswWmk5QUtWRGFUcGZDdnA2a1hvSUlmSG1od0xQWW82NTNHdDBMek5iVkJHZEc4NWUxWjVVV2FtUDlFVE5WeklSNUVEaWFETVZ4WDUxSXNJVGxzXy00SUhtU1l3ZnFFNUx4UkdEcFE1U2NPSzAwWFgxR3Z1MDNLSHRNQk9vX3VaY3c?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-14",
+      "via_news": true,
+      "context": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts  (FreeJobAlert.Com)",
+      "id": "fellowship-news-a1d9749ed47a",
+      "source_id": "fellowship-news",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "category": "fellowship",
+      "apply_page": "https://csirhrdg.res.in/",
+      "checklist": "fellowship",
+      "score": 7,
+      "matched": [
+        "research associate",
+        "senior research fellow",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
+    },
+    "fellowship-news-58b4522a5e4b": {
+      "title": "IIT Roorkee Recruitment 2026 – Apply Online for Project Fellow / Research Associate Posts",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaUlONFhlSjV0MEg4MnI2VHBSdThwYzRLeDJrUmZsV0hNLVZTTHNEd25MUWxfeHRNeVktZHlMTVZQUG1WQXZ3UWZuWUxmZEJzdjJsRzdlQ2NORVZhT1VUUUxpb002RHFKTDd3SWk1bWhuSHR6LUFteXdSX085azk5ejRSeFJGdU1rRnJOM1JHUEFCcWhoT0o2UjVYM0EtVFJOeUNkWTNaS1JVQ0lw?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-01",
+      "via_news": true,
+      "context": "IIT Roorkee Recruitment 2026 – Apply Online for Project Fellow / Research Associate Posts  (FreeJobAlert.Com)",
+      "id": "fellowship-news-58b4522a5e4b",
+      "source_id": "fellowship-news",
+      "org": "Fellowships (JRF / SRF / post-doc in soil & agri sciences)",
+      "category": "fellowship",
+      "apply_page": "https://csirhrdg.res.in/",
+      "checklist": "fellowship",
+      "score": 4,
+      "matched": [
+        "research associate",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-19T08:30:20",
-    "new_count": 2,
-    "event_count": 2
+    "last_run": "2026-12-19T15:43:10",
+    "new_count": 8,
+    "event_count": 8
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 113,
       "found": 1,
-      "at": "2026-12-19T08:26:50"
+      "at": "2026-12-19T15:40:52"
     },
     "nrsc": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-19T08:26:51"
+      "at": "2026-12-19T15:40:53"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-19T08:26:53"
+      "at": "2026-12-19T15:40:54"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-19T08:26:57"
+      "at": "2026-12-19T15:40:58"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-19T08:26:57"
+      "at": "2026-12-19T15:40:59"
     },
     "iari": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-19T08:27:02"
+      "at": "2026-12-19T15:41:01"
     },
     "icar-soil-news": {
       "ok": true,
       "scanned": 10,
       "found": 1,
-      "at": "2026-12-19T08:27:02"
+      "at": "2026-12-19T15:41:02"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 63,
-      "found": 5,
-      "at": "2026-12-19T08:27:02"
+      "scanned": 62,
+      "found": 3,
+      "at": "2026-12-19T15:41:02"
     },
     "kvk-projects-news": {
       "ok": true,
       "scanned": 100,
       "found": 6,
-      "at": "2026-12-19T08:27:03"
+      "at": "2026-12-19T15:41:04"
     },
     "ibps": {
       "ok": true,
       "scanned": 8,
       "found": 1,
-      "at": "2026-12-19T08:27:05"
+      "at": "2026-12-19T15:41:06"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-19T08:28:49"
+      "at": "2026-12-19T15:42:50"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 22,
+      "scanned": 23,
       "found": 0,
-      "at": "2026-12-19T08:28:49"
+      "at": "2026-12-19T15:42:50"
     },
     "bank-agri-news": {
       "ok": true,
-      "scanned": 14,
+      "scanned": 15,
       "found": 0,
-      "at": "2026-12-19T08:28:50"
+      "at": "2026-12-19T15:42:51"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 67,
+      "scanned": 63,
       "found": 1,
-      "at": "2026-12-19T08:28:50"
+      "at": "2026-12-19T15:42:51"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 72,
+      "scanned": 73,
       "found": 1,
-      "at": "2026-12-19T08:28:50"
+      "at": "2026-12-19T15:42:51"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 58,
+      "scanned": 57,
       "found": 0,
-      "at": "2026-12-19T08:28:51"
+      "at": "2026-12-19T15:42:52"
     },
     "dairy-coop-news": {
       "ok": true,
-      "scanned": 7,
+      "scanned": 6,
       "found": 0,
-      "at": "2026-12-19T08:28:51"
+      "at": "2026-12-19T15:42:52"
     },
     "upsc-news": {
       "ok": true,
       "scanned": 68,
       "found": 1,
-      "at": "2026-12-19T08:28:51"
+      "at": "2026-12-19T15:42:52"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-19T08:29:02"
+      "at": "2026-12-19T15:43:03"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 59,
+      "scanned": 60,
       "found": 0,
-      "at": "2026-12-19T08:29:02"
+      "at": "2026-12-19T15:43:03"
     },
     "forest-soil-news": {
       "ok": true,
       "scanned": 71,
       "found": 0,
-      "at": "2026-12-19T08:29:03"
+      "at": "2026-12-19T15:43:04"
     },
     "upsssc-news": {
       "ok": true,
       "scanned": 87,
       "found": 0,
-      "at": "2026-12-19T08:29:03"
+      "at": "2026-12-19T15:43:04"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 11,
+      "scanned": 12,
       "found": 0,
-      "at": "2026-12-19T08:29:03"
+      "at": "2026-12-19T15:43:04"
     },
     "state-psc-news": {
       "ok": true,
       "scanned": 59,
       "found": 0,
-      "at": "2026-12-19T08:29:04"
+      "at": "2026-12-19T15:43:05"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 2,
       "found": 0,
-      "at": "2026-12-19T08:29:04"
+      "at": "2026-12-19T15:43:05"
     },
     "pau": {
       "ok": true,
       "scanned": 4,
       "found": 1,
-      "at": "2026-12-19T08:30:17"
+      "at": "2026-12-19T15:43:07"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 66,
+      "scanned": 69,
       "found": 6,
-      "at": "2026-12-19T08:30:17"
+      "at": "2026-12-19T15:43:07"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 67,
+      "scanned": 68,
       "found": 6,
-      "at": "2026-12-19T08:30:18"
+      "at": "2026-12-19T15:43:07"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 62,
-      "found": 0,
-      "at": "2026-12-19T08:30:18"
+      "scanned": 61,
+      "found": 3,
+      "at": "2026-12-19T15:43:08"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 70,
       "found": 0,
-      "at": "2026-12-19T08:30:18"
+      "at": "2026-12-19T15:43:08"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 14,
       "found": 0,
-      "at": "2026-12-19T08:30:19"
+      "at": "2026-12-19T15:43:09"
     }
   }
 }
