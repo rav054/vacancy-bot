@@ -1,4 +1,41 @@
 {
-  "generated": "2026-12-23T09:02:44",
-  "events": []
+  "generated": "2026-12-23T17:46:18",
+  "events": [
+    {
+      "kind": "deadline",
+      "id": "ibps-8e7362e37076",
+      "org": "IBPS (AFO / Specialist Officers, CRP-SPL)",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "apply_page": "https://www.ibps.in/index.php/specialist-officers/",
+      "days_left": 0,
+      "last_date": "2026-12-23",
+      "threshold": 0,
+      "urgency": "critical"
+    },
+    {
+      "kind": "new",
+      "id": "icar-news-0e76fca73c46",
+      "org": "ICAR institutes & Agricultural Universities",
+      "title": "Bihar Job Alert: No NET, No Written Exam! Pusa Agriculture University Announces 42 Vacancies With Level-10 Salary",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzVmazBpWlBReEd3TFdkT2x5WmVxMUdhLWMwU0NvRXJBYWlYTWRnaW5iOHpZUF9SWG5lV0RTWTBNTEtXMm91SkltUFZCRVJ0UG05amY0RkN1eTVVR0tlUGg1NnVncWZrbVBsQWVTMXIyUjNkYzdKeGotaTRtci1uZ1g1VHBid2pZZ0tXMkpXSlA?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "ibps-8e7362e37076",
+      "org": "IBPS (AFO / Specialist Officers, CRP-SPL)",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "apply_page": "https://www.ibps.in/index.php/specialist-officers/",
+      "days_left": 0,
+      "last_date": "2026-12-23",
+      "via_news": false,
+      "urgency": "new"
+    }
+  ]
 }
