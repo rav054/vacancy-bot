@@ -3341,10 +3341,74 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "enriched": true
+    },
+    "professor-news-0a1a302c593d": {
+      "title": "PDKV Assistant Professor of Agricultural Engineering Recruitment 2026 – Walkin",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmJib0Rqc3lqQml5czRSMnVaYlV1ZDVfUnZzaFdYbHRmTC04VXUzRXk4VmZWOFVUNmhmMmdJdDdJYkZSX0p0VlluWDYtWU9COF93ck5WRENZS3hWSHBaNGNrVzhkNzhpZGRoSmJwcndSS3JIU1RlbFRKQmEtUWFRM04zbmc5cFk2V0VXWVBMTHJxc1dLZFlhOTBmS0Jwc2l6NDVLMVhfTC1JRVZiZW5UNUhJNzQ3UQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-24",
+      "via_news": true,
+      "context": "PDKV Assistant Professor of Agricultural Engineering Recruitment 2026 – Walkin  (FreeJobAlert.Com)",
+      "id": "professor-news-0a1a302c593d",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 10,
+      "matched": [
+        "agricultural",
+        "assistant professor",
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "enriched": true
+    },
+    "professor-news-adaca9367048": {
+      "title": "Andhra University DPIIT-IPR Chair Professor Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnpZYVR3RHp0aWhxNzNRZEs3eWIyR3dWaFU3U2E5RHhFWF9ldXhnQ0VoNTRiZ2Y3Sm5vQkgxdlFoYlQ3cVJKajhyNzZEcXU3U3F3Sk9hNlRhUEhRajMzSUR2MWVQdTRLclFHZjZTYm9lRWxSUTlZaTRZV2tyUXBJVUgyZlRDdDFJUjBZdXFjRTZ3ZTJURHZLQS1ULS1RLTZiaEtQT3p4bE45QQ?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-19",
+      "via_news": true,
+      "context": "Andhra University DPIIT-IPR Chair Professor Recruitment 2026 – Apply Offline  (FreeJobAlert.Com)",
+      "id": "professor-news-adaca9367048",
+      "source_id": "professor-news",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "category": "academia",
+      "apply_page": "https://www.ugc.gov.in/",
+      "checklist": "professor",
+      "score": 4,
+      "matched": [
+        "professor",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-24T09:16:03",
+    "last_run": "2026-12-24T17:34:57",
     "new_count": 2,
     "event_count": 2
   },
@@ -3353,187 +3417,187 @@
       "ok": true,
       "scanned": 113,
       "found": 1,
-      "at": "2026-12-24T09:13:34"
+      "at": "2026-12-24T17:32:28"
     },
     "nrsc": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-24T09:13:35"
+      "at": "2026-12-24T17:32:29"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-24T09:13:37"
+      "at": "2026-12-24T17:32:30"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-24T09:13:39"
+      "at": "2026-12-24T17:32:33"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-24T09:13:39"
+      "at": "2026-12-24T17:32:33"
     },
     "iari": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-24T09:13:46"
+      "at": "2026-12-24T17:32:41"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 10,
+      "scanned": 24,
       "found": 0,
-      "at": "2026-12-24T09:13:46"
+      "at": "2026-12-24T17:32:42"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 65,
+      "scanned": 69,
       "found": 5,
-      "at": "2026-12-24T09:13:46"
+      "at": "2026-12-24T17:32:42"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 98,
+      "scanned": 100,
       "found": 6,
-      "at": "2026-12-24T09:13:47"
+      "at": "2026-12-24T17:32:43"
     },
     "ibps": {
       "ok": true,
-      "scanned": 14,
-      "found": 1,
-      "at": "2026-12-24T09:13:48"
+      "scanned": 15,
+      "found": 0,
+      "at": "2026-12-24T17:32:46"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-24T09:15:33"
+      "at": "2026-12-24T17:34:29"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 70,
+      "scanned": 68,
       "found": 0,
-      "at": "2026-12-24T09:15:34"
+      "at": "2026-12-24T17:34:29"
     },
     "bank-agri-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 6,
       "found": 0,
-      "at": "2026-12-24T09:15:34"
+      "at": "2026-12-24T17:34:30"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 31,
+      "scanned": 36,
       "found": 1,
-      "at": "2026-12-24T09:15:34"
+      "at": "2026-12-24T17:34:30"
     },
     "fert-psu-news": {
       "ok": true,
       "scanned": 74,
       "found": 1,
-      "at": "2026-12-24T09:15:35"
+      "at": "2026-12-24T17:34:30"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 65,
+      "scanned": 66,
       "found": 0,
-      "at": "2026-12-24T09:15:35"
+      "at": "2026-12-24T17:34:31"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 3,
       "found": 0,
-      "at": "2026-12-24T09:15:35"
+      "at": "2026-12-24T17:34:31"
     },
     "upsc-news": {
       "ok": true,
       "scanned": 68,
       "found": 1,
-      "at": "2026-12-24T09:15:36"
+      "at": "2026-12-24T17:34:31"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-24T09:15:46"
+      "at": "2026-12-24T17:34:42"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 57,
+      "scanned": 54,
       "found": 0,
-      "at": "2026-12-24T09:15:47"
+      "at": "2026-12-24T17:34:43"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 70,
+      "scanned": 72,
       "found": 2,
-      "at": "2026-12-24T09:15:47"
+      "at": "2026-12-24T17:34:43"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 84,
+      "scanned": 82,
       "found": 0,
-      "at": "2026-12-24T09:15:47"
+      "at": "2026-12-24T17:34:43"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 11,
+      "scanned": 10,
       "found": 0,
-      "at": "2026-12-24T09:15:48"
+      "at": "2026-12-24T17:34:44"
     },
     "state-psc-news": {
       "ok": true,
       "scanned": 57,
       "found": 0,
-      "at": "2026-12-24T09:15:48"
+      "at": "2026-12-24T17:34:44"
     },
     "state-agri-dept-news": {
       "ok": true,
-      "scanned": 0,
+      "scanned": 1,
       "found": 0,
-      "at": "2026-12-24T09:15:48"
+      "at": "2026-12-24T17:34:45"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-24T09:15:56"
+      "at": "2026-12-24T17:34:53"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 47,
-      "found": 3,
-      "at": "2026-12-24T09:15:58"
+      "scanned": 61,
+      "found": 5,
+      "at": "2026-12-24T17:34:54"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 66,
+      "scanned": 69,
       "found": 6,
-      "at": "2026-12-24T09:15:59"
+      "at": "2026-12-24T17:34:54"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 52,
-      "found": 2,
-      "at": "2026-12-24T09:15:59"
+      "scanned": 56,
+      "found": 1,
+      "at": "2026-12-24T17:34:55"
     },
     "private-agri-news": {
       "ok": true,
       "scanned": 69,
       "found": 0,
-      "at": "2026-12-24T09:16:01"
+      "at": "2026-12-24T17:34:55"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 11,
       "found": 0,
-      "at": "2026-12-24T09:16:01"
+      "at": "2026-12-24T17:34:55"
     }
   }
 }
