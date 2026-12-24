@@ -1,24 +1,12 @@
 {
-  "generated": "2026-12-23T17:46:18",
+  "generated": "2026-12-24T09:16:03",
   "events": [
     {
-      "kind": "deadline",
-      "id": "ibps-8e7362e37076",
-      "org": "IBPS (AFO / Specialist Officers, CRP-SPL)",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "apply_page": "https://www.ibps.in/index.php/specialist-officers/",
-      "days_left": 0,
-      "last_date": "2026-12-23",
-      "threshold": 0,
-      "urgency": "critical"
-    },
-    {
       "kind": "new",
-      "id": "icar-news-0e76fca73c46",
-      "org": "ICAR institutes & Agricultural Universities",
-      "title": "Bihar Job Alert: No NET, No Written Exam! Pusa Agriculture University Announces 42 Vacancies With Level-10 Salary",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzVmazBpWlBReEd3TFdkT2x5WmVxMUdhLWMwU0NvRXJBYWlYTWRnaW5iOHpZUF9SWG5lV0RTWTBNTEtXMm91SkltUFZCRVJ0UG05amY0RkN1eTVVR0tlUGg1NnVncWZrbVBsQWVTMXIyUjNkYzdKeGotaTRtci1uZ1g1VHBid2pZZ0tXMkpXSlA?oc=5",
+      "id": "kvk-projects-news-f587f901adbb",
+      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
+      "title": "CCS HAU Young Professional Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2IwRHQ4bUduV3gya2hMX1RpdjN5RUZCdXJHazZKNkRjSFUwS1JDUzV2cDRtWDQ0V0pZRFExYXd5cEVwSllDVjI3TG44d1BBSy1Xa20tek9QS0Q5c1RtcjhJa1c4SnpuZjJQUFVkNEJDNFR6eGVHZ3Z2MExYMmV4WVBIREdFZG5KWVlHSmlwaHo2VjVuNUpyNmVaR19WQnZBZkdLYkxn?oc=5",
       "apply_page": "https://icar.org.in/",
       "days_left": null,
       "last_date": null,
@@ -27,14 +15,14 @@
     },
     {
       "kind": "new",
-      "id": "ibps-8e7362e37076",
-      "org": "IBPS (AFO / Specialist Officers, CRP-SPL)",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "apply_page": "https://www.ibps.in/index.php/specialist-officers/",
-      "days_left": 0,
-      "last_date": "2026-12-23",
-      "via_news": false,
+      "id": "professor-news-944d5a556f5c",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "title": "PDKV Contractual Assistant Professor (Statistics) Recruitment 2026: Walk-in",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjJ1NTVIWEprZTc4TWhEQ2UzQjZyVFZJUlF1SW5MdFAzS2Ewa25GbEc2TkRyWEFna2FxM3lESkJ3WGRNVDFhMlB1NmJJUkdLVDZpUnJhT3VkN3h1OTBVdFlxR3FjX0tEWGNlOXp3TnpCTXhoRDhfSllMSS1NX29Xbmg0S2p0ZkNqWEhVSDFwV1BSeGhHcXhlVXNqcDFpS1VSNFM0VWZoVTZVbG5KYVdR?oc=5",
+      "apply_page": "https://www.ugc.gov.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
       "urgency": "new"
     }
   ]
