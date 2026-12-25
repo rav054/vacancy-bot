@@ -3467,199 +3467,232 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "enriched": true
+    },
+    "forest-soil-news-a6d6beee9c2c": {
+      "title": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdldadGJmcFZYM3ItNzBzUFB2MWV3VHJFV2dLSUYwUVhEVnlxem1XNGhFLUw2bnYwM0pjYkVZdDVXV2p5OFI3cm53TXFlQnRKT200OTFpaTNfdDloX2lvX0U2VTQwZzlhbnduZWJpNllhd3hRQ045dldlbEdlSG14dHB0S1BNMUdBeThjQW1MRnZiSXowWHkxdHFMV3ZnRjhDYzZ5aFU4ZHM3Y0djdjlBazJR?oc=5",
+      "advt_no": "",
+      "location": "",
+      "opening_date": null,
+      "last_date": null,
+      "published": "2026-12-23",
+      "via_news": true,
+      "context": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline  (FreeJobAlert.Com)",
+      "id": "forest-soil-news-a6d6beee9c2c",
+      "source_id": "forest-soil-news",
+      "org": "Forest service, ICFRE & soil conservation departments",
+      "category": "central",
+      "apply_page": "https://icfre.gov.in/",
+      "checklist": "central",
+      "score": 9,
+      "matched": [
+        "soil conservation",
+        "soil",
+        "officer",
+        "recruitment"
+      ],
+      "applied": false,
+      "dismissed": false,
+      "deadline_override": null,
+      "notes": "",
+      "notified": [],
+      "checked_items": [],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-25T09:27:10",
-    "new_count": 4,
-    "event_count": 4
+    "last_run": "2026-12-25T17:31:35",
+    "new_count": 1,
+    "event_count": 1
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 113,
       "found": 1,
-      "at": "2026-12-25T09:24:40"
+      "at": "2026-12-25T17:29:10"
     },
     "nrsc": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-25T09:24:41"
+      "at": "2026-12-25T17:29:11"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-25T09:24:42"
+      "at": "2026-12-25T17:29:13"
     },
     "iisr": {
       "ok": true,
       "scanned": 5,
       "found": 0,
-      "at": "2026-12-25T09:24:44"
+      "at": "2026-12-25T17:29:17"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 2,
-      "at": "2026-12-25T09:24:45"
+      "at": "2026-12-25T17:29:18"
     },
     "iari": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-25T09:24:48"
+      "at": "2026-12-25T17:29:20"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 22,
+      "scanned": 24,
       "found": 1,
-      "at": "2026-12-25T09:24:48"
+      "at": "2026-12-25T17:29:21"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 63,
-      "found": 5,
-      "at": "2026-12-25T09:24:49"
+      "scanned": 62,
+      "found": 3,
+      "at": "2026-12-25T17:29:21"
     },
     "kvk-projects-news": {
       "ok": true,
       "scanned": 100,
       "found": 6,
-      "at": "2026-12-25T09:24:49"
+      "at": "2026-12-25T17:29:22"
     },
     "ibps": {
       "ok": true,
       "scanned": 15,
       "found": 0,
-      "at": "2026-12-25T09:24:52"
+      "at": "2026-12-25T17:29:24"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-25T09:26:31"
+      "at": "2026-12-25T17:31:07"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 70,
+      "scanned": 69,
       "found": 0,
-      "at": "2026-12-25T09:26:32"
+      "at": "2026-12-25T17:31:10"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 9,
       "found": 0,
-      "at": "2026-12-25T09:26:32"
+      "at": "2026-12-25T17:31:10"
     },
     "iffco-news": {
       "ok": true,
-      "scanned": 32,
+      "scanned": 30,
       "found": 1,
-      "at": "2026-12-25T09:26:32"
+      "at": "2026-12-25T17:31:10"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 74,
+      "scanned": 75,
       "found": 1,
-      "at": "2026-12-25T09:26:33"
+      "at": "2026-12-25T17:31:11"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 63,
+      "scanned": 60,
       "found": 0,
-      "at": "2026-12-25T09:26:33"
+      "at": "2026-12-25T17:31:11"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 3,
       "found": 0,
-      "at": "2026-12-25T09:26:33"
+      "at": "2026-12-25T17:31:14"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 69,
+      "scanned": 68,
       "found": 1,
-      "at": "2026-12-25T09:26:34"
+      "at": "2026-12-25T17:31:16"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-25T09:26:44"
+      "at": "2026-12-25T17:31:27"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 53,
+      "scanned": 54,
       "found": 0,
-      "at": "2026-12-25T09:26:44"
+      "at": "2026-12-25T17:31:27"
     },
     "forest-soil-news": {
       "ok": true,
       "scanned": 74,
-      "found": 1,
-      "at": "2026-12-25T09:26:44"
+      "found": 2,
+      "at": "2026-12-25T17:31:28"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 84,
+      "scanned": 82,
       "found": 0,
-      "at": "2026-12-25T09:26:45"
+      "at": "2026-12-25T17:31:28"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 11,
       "found": 0,
-      "at": "2026-12-25T09:26:45"
+      "at": "2026-12-25T17:31:28"
     },
     "state-psc-news": {
       "ok": true,
       "scanned": 55,
       "found": 0,
-      "at": "2026-12-25T09:26:45"
+      "at": "2026-12-25T17:31:29"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 1,
       "found": 0,
-      "at": "2026-12-25T09:26:46"
+      "at": "2026-12-25T17:31:29"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-25T09:27:07"
+      "at": "2026-12-25T17:31:31"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 61,
-      "found": 5,
-      "at": "2026-12-25T09:27:07"
+      "scanned": 60,
+      "found": 4,
+      "at": "2026-12-25T17:31:31"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 66,
+      "scanned": 67,
       "found": 6,
-      "at": "2026-12-25T09:27:08"
+      "at": "2026-12-25T17:31:32"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 54,
-      "found": 5,
-      "at": "2026-12-25T09:27:08"
+      "scanned": 52,
+      "found": 2,
+      "at": "2026-12-25T17:31:32"
     },
     "private-agri-news": {
       "ok": true,
-      "scanned": 70,
+      "scanned": 72,
       "found": 0,
-      "at": "2026-12-25T09:27:09"
+      "at": "2026-12-25T17:31:33"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 10,
       "found": 0,
-      "at": "2026-12-25T09:27:09"
+      "at": "2026-12-25T17:31:33"
     }
   }
 }
