@@ -3174,7 +3174,7 @@
     }
   },
   "meta": {
-    "last_run": "2026-12-28T10:16:50",
+    "last_run": "2026-12-28T21:23:42",
     "new_count": 0,
     "event_count": 0
   },
@@ -3183,187 +3183,187 @@
       "ok": true,
       "scanned": 113,
       "found": 1,
-      "at": "2026-12-28T10:14:33"
+      "at": "2026-12-28T21:21:13"
     },
     "nrsc": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-28T10:14:34"
+      "at": "2026-12-28T21:21:14"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-28T10:14:35"
+      "at": "2026-12-28T21:21:16"
     },
     "iisr": {
       "ok": true,
       "scanned": 3,
       "found": 0,
-      "at": "2026-12-28T10:14:40"
+      "at": "2026-12-28T21:21:18"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 1,
-      "at": "2026-12-28T10:14:40"
+      "at": "2026-12-28T21:21:19"
     },
     "iari": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-28T10:14:43"
+      "at": "2026-12-28T21:21:28"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 15,
+      "scanned": 14,
       "found": 1,
-      "at": "2026-12-28T10:14:43"
+      "at": "2026-12-28T21:21:28"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 58,
+      "scanned": 59,
       "found": 5,
-      "at": "2026-12-28T10:14:43"
+      "at": "2026-12-28T21:21:28"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 78,
+      "scanned": 79,
       "found": 2,
-      "at": "2026-12-28T10:14:44"
+      "at": "2026-12-28T21:21:29"
     },
     "ibps": {
       "ok": true,
       "scanned": 15,
       "found": 1,
-      "at": "2026-12-28T10:14:45"
+      "at": "2026-12-28T21:21:33"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-28T10:16:30"
+      "at": "2026-12-28T21:23:20"
     },
     "nabard-news": {
       "ok": true,
-      "scanned": 74,
+      "scanned": 73,
       "found": 0,
-      "at": "2026-12-28T10:16:30"
+      "at": "2026-12-28T21:23:20"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 9,
       "found": 0,
-      "at": "2026-12-28T10:16:30"
+      "at": "2026-12-28T21:23:20"
     },
     "iffco-news": {
       "ok": true,
       "scanned": 24,
       "found": 1,
-      "at": "2026-12-28T10:16:31"
+      "at": "2026-12-28T21:23:21"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 76,
+      "scanned": 75,
       "found": 1,
-      "at": "2026-12-28T10:16:31"
+      "at": "2026-12-28T21:23:21"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 54,
+      "scanned": 56,
       "found": 0,
-      "at": "2026-12-28T10:16:31"
+      "at": "2026-12-28T21:23:22"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 2,
       "found": 0,
-      "at": "2026-12-28T10:16:32"
+      "at": "2026-12-28T21:23:22"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 68,
+      "scanned": 67,
       "found": 1,
-      "at": "2026-12-28T10:16:32"
+      "at": "2026-12-28T21:23:22"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-28T10:16:43"
+      "at": "2026-12-28T21:23:34"
     },
     "central-agri-news": {
       "ok": true,
       "scanned": 52,
       "found": 0,
-      "at": "2026-12-28T10:16:43"
+      "at": "2026-12-28T21:23:34"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 66,
+      "scanned": 63,
       "found": 1,
-      "at": "2026-12-28T10:16:43"
+      "at": "2026-12-28T21:23:35"
     },
     "upsssc-news": {
       "ok": true,
-      "scanned": 79,
+      "scanned": 78,
       "found": 0,
-      "at": "2026-12-28T10:16:44"
+      "at": "2026-12-28T21:23:35"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "found": 0,
-      "at": "2026-12-28T10:16:44"
+      "at": "2026-12-28T21:23:35"
     },
     "state-psc-news": {
       "ok": true,
-      "scanned": 53,
+      "scanned": 51,
       "found": 0,
-      "at": "2026-12-28T10:16:44"
+      "at": "2026-12-28T21:23:36"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 1,
       "found": 0,
-      "at": "2026-12-28T10:16:44"
+      "at": "2026-12-28T21:23:36"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-28T10:16:46"
+      "at": "2026-12-28T21:23:38"
     },
     "professor-news": {
       "ok": true,
       "scanned": 58,
       "found": 2,
-      "at": "2026-12-28T10:16:47"
+      "at": "2026-12-28T21:23:39"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 63,
+      "scanned": 60,
       "found": 6,
-      "at": "2026-12-28T10:16:47"
+      "at": "2026-12-28T21:23:39"
     },
     "fellowship-news": {
       "ok": true,
       "scanned": 53,
       "found": 2,
-      "at": "2026-12-28T10:16:47"
+      "at": "2026-12-28T21:23:39"
     },
     "private-agri-news": {
       "ok": true,
-      "scanned": 68,
+      "scanned": 67,
       "found": 0,
-      "at": "2026-12-28T10:16:48"
+      "at": "2026-12-28T21:23:40"
     },
     "cgiar-news": {
       "ok": true,
       "scanned": 9,
       "found": 0,
-      "at": "2026-12-28T10:16:48"
+      "at": "2026-12-28T21:23:40"
     }
   }
 }
