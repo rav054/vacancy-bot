@@ -1,4 +1,41 @@
 {
-  "generated": "2026-12-28T21:23:42",
-  "events": []
+  "generated": "2026-12-29T09:57:44",
+  "events": [
+    {
+      "kind": "deadline",
+      "id": "icar-news-79d94ffa8e7b",
+      "org": "ICAR institutes & Agricultural Universities",
+      "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1ZNOTFMb2Zrc1V3Wjd0MDBtSkh6TS1kOTFKNEJMcUpLclUwTFVKS3JtZUs3YzR4VndfRDg0MDlvendQTC00Um5BMGZVVGlHVHRVNG5ERG1sbFVtR0JRc09uYzl3TzBhN3VNUmtkT3dLWWczT3RQakJJbFFmZ3F1bXpzYlBQUUozXzFmSVU4VjE4VFFO?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": 14,
+      "last_date": "2027-01-12",
+      "threshold": 14,
+      "urgency": "warning"
+    },
+    {
+      "kind": "new",
+      "id": "icar-soil-news-f731a12137ec",
+      "org": "ICAR soil & land-resource institutes",
+      "title": "PAU Junior Field/Lab Helper (Soil Science) Recruitment 2026 – Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDB6T2Q3cmtCODdNdGhFNEM5bnVfOUwxM1V2di1aMXRSRElxXy1sNHYyYzFkZ202RnRnN2d2QmwycXI2NUQwcmN3N2ZUWEc2SEV6cmZJZmJKckZjOHI0dmlMUlhkekFxQ2hHc3NlbHBQYnBrT1B2eDlVWG9RMlFRLUFQOVhBLUJEUThYNDV2eHAtSUpTRjFqUnhBczNSd3BjekZCbm1R?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    },
+    {
+      "kind": "new",
+      "id": "professor-news-fc104bc64d3c",
+      "org": "Professor / Assistant Professor (Soil Science & Agri)",
+      "title": "Kalakshetra Foundation Assistant Professor (Bharatanatyam) Recruitment 2026: Apply Offline",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3luUTRuVnExS3MwZVMzY09xZTRqRWdGV2UwSkdjbEVmbGczNW1NNnVIRndmeUQ5Q1FtUERGeFBVYmJNNWFpRFpiN1lZR1ljY1NzVDB1ekV2TndsS0lTbmRnSDNjdTlZRmZIem5Wa1h2b2RmZ21VUldyaWZ6dnhGR295aHlqdTloek9EMkdiaFpFbzNZOEI1dlhuZUNGempYc0Npang4S04?oc=5",
+      "apply_page": "https://www.ugc.gov.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    }
+  ]
 }
