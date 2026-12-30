@@ -169,7 +169,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "asrb-eeec21a4e78b": {
@@ -233,7 +233,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "forest-soil-news-a3010a3f00d4": {
       "title": "TN Forest Technical Assistant Recruitment 2026 – Apply Online",
@@ -363,38 +363,6 @@
       "last_seen": "2026-11-27",
       "enriched": true
     },
-    "professor-news-64b4f242f126": {
-      "title": "AIIMS Jammu Faculty Recruitment 2026 – Apply Online for 76 Professor, Assistant Professor and More Posts",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWU5MeUZibG1BeUVPMWdOb3dpWHlVQ0ZDLU9MTTlTR1c5cl9RQUhYb20yZEJvUlR2SW9GSFl0TWxHUHNZOHZ1UTFDNllqcDFBOTA0cFFZVFlzZm5QVERiSld5b01qdmM0ZmlmT0VNVlFmS2w5bTZoMjJmdlN4VkZiRjVsdXpDTFRGa2ZpQjE2WVhQT0c0MG9MeHd3cHVXX0lCYjV0djN2bGsxQl9UZVZYQ3gxYUZ6Y1dGM0dpT1VsX2RKTFR0UVpWV2NsNWsxczFwUVdIUVVtZU1VbWdROE5yMQ?oc=5",
-      "advt_no": "",
-      "location": "",
-      "opening_date": null,
-      "last_date": null,
-      "published": "2026-11-14",
-      "via_news": true,
-      "context": "AIIMS Jammu Faculty Recruitment 2026 – Apply Online for 76 Professor, Assistant Professor and More Posts  (FreeJobAlert.Com)",
-      "id": "professor-news-64b4f242f126",
-      "source_id": "professor-news",
-      "org": "Professor / Assistant Professor (Soil Science & Agri)",
-      "category": "academia",
-      "apply_page": "https://www.ugc.gov.in/",
-      "checklist": "professor",
-      "score": 7,
-      "matched": [
-        "assistant professor",
-        "professor",
-        "recruitment"
-      ],
-      "applied": false,
-      "dismissed": false,
-      "deadline_override": null,
-      "notes": "",
-      "notified": [],
-      "checked_items": [],
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "enriched": true
-    },
     "icar-news-5fed0eca1b28": {
       "title": "Telangana approves recruitment to 566 posts at agriculture varsity",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Hbk5KUkRPaGViOE9wdHpPOXBoeU1hTjg0MlIzbVJxSm0xelJ3clVmLWVtSU5seGhNUFJKTEdfc2pxQmJRdTVZR2JfUlFSazVFbzBkWXR4a0t3bnNFTTdmR1hrUGtiZnVzWVJkYjRzd2ZFRzlaUG9aYjRoOE1Idw?oc=5",
@@ -423,7 +391,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "sau-news-deceee853219": {
@@ -454,7 +422,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-44e5f511c59b": {
@@ -555,37 +523,6 @@
       "last_seen": "2026-12-04",
       "enriched": true
     },
-    "icar-news-5210cd60eb33": {
-      "title": "Manipur Agriculture Recruitment 2026 Notification Out For 138 ATM, BTM Posts, Apply Online",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX3hDUXZnOU9UZWZpcXNWaDc1Z2F2bVBka09VYzBlR1Rpc3BwZl9qVDVNaUhoUkkzLWVuMlMzTks2SVg2Z3ZnbGRkTFlPN3hCbUQzTlJ3OFBfOUNqNXZhcTE0V3dlRWM0LXRuNmRiZVNGMXdMX0kwaVlkdTQzcV9yNWwzMGJqdw?oc=5",
-      "advt_no": "",
-      "location": "",
-      "opening_date": null,
-      "last_date": null,
-      "published": "2026-11-14",
-      "via_news": true,
-      "context": "Manipur Agriculture Recruitment 2026 Notification Out For 138 ATM, BTM Posts, Apply Online  (Adda247)",
-      "id": "icar-news-5210cd60eb33",
-      "source_id": "icar-news",
-      "org": "ICAR institutes & Agricultural Universities",
-      "category": "research",
-      "apply_page": "https://icar.org.in/",
-      "checklist": "professor",
-      "score": 4,
-      "matched": [
-        "agriculture",
-        "recruitment"
-      ],
-      "applied": false,
-      "dismissed": false,
-      "deadline_override": null,
-      "notes": "",
-      "notified": [],
-      "checked_items": [],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "enriched": true
-    },
     "icar-news-dc5578f8ee8e": {
       "title": "ICAR-DKMA Recruitment 2026 – Apply Online for 6 Senior Consultant, Young Professional Posts",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ2xMTU9IWl9QYkpLcGN1WHpGMXNrZDlFT1ZoQW03dlF0anh2V2JhOHVuQXpyOFhfQ3ZZZDZaSzlHWXBBc2FnYnRNNTJOOHBEMmdDN3g5azQxVmJXcm5lM0FnUndpSUgxb3lqQWZweHFsZ29Sd3hSdnhMel9FUVRtZVhMd25iU1Q5Sy1LamJSMDFnOUttVEt6YUU5NURSTUdhOWFSb2kwSHg?oc=5",
@@ -646,7 +583,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "icar-news-79d94ffa8e7b": {
@@ -680,7 +617,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "state-agri-dept-news-f466ffd129fe": {
       "title": "MPKV Recruitment 2026 – Apply Offline for Agriculture Assistant / Field Assistant Posts",
@@ -773,7 +710,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "kvk-projects-news-12b9930bf7ba": {
@@ -924,7 +861,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "icar-news-d9228b3c0c1e": {
@@ -955,7 +892,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "kvk-projects-news-22d7014307a1": {
@@ -1081,7 +1018,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "sau-news-4583885c1524": {
@@ -1176,7 +1113,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "fellowship-news-dfea457ed627": {
@@ -1334,7 +1271,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-ae3661c09925": {
@@ -1493,7 +1430,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-83499c603c4c": {
@@ -1619,7 +1556,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-d47fa3e6513c": {
@@ -1720,7 +1657,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "icar-news-bcb4657fd63e": {
       "title": "Directorate of Agriculture, Manipur Senior Scientist cum Head Recruitment 2026 – Apply Online",
@@ -1969,7 +1906,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "kvk-projects-news-c5e3384011e2": {
@@ -2223,7 +2160,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "sau-news-39b5f81c297c": {
@@ -2254,7 +2191,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "fellowship-news-6663e6aaa09b": {
@@ -2379,7 +2316,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-e2deacc7efc5": {
@@ -2411,7 +2348,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "fellowship-news-d29d8db234d9": {
@@ -2442,7 +2379,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "fellowship-news-b39173915ced": {
@@ -2539,37 +2476,6 @@
       "last_seen": "2026-12-23",
       "enriched": true
     },
-    "kvk-projects-news-486b101c02c6": {
-      "title": "ICAR-IIMR Senior Research Fellow Recruitment 2026 – Walk-in",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXBJOWNXbWhFZHlrb0d0SlcxMUV4czR0ZXpvN1NJaU5wUERpTmZhUENRYnkwTGdsS240bXlHaXJwNXFpMDMtT3JtLV9ya3cwQUdQZ3FiYlAybVJqcmZQaURmSzg4emxpTXVVbDBiZFh4Y3ZsQUFRd3F1cV9IX3JqT1dxNFhHTlhhZkF2blE0V2VEMWh3RVpBX3A2VQ?oc=5",
-      "advt_no": "",
-      "location": "",
-      "opening_date": null,
-      "last_date": null,
-      "published": "2026-11-14",
-      "via_news": true,
-      "context": "ICAR-IIMR Senior Research Fellow Recruitment 2026 – Walk-in  (FreeJobAlert.Com)",
-      "id": "kvk-projects-news-486b101c02c6",
-      "source_id": "kvk-projects-news",
-      "org": "KVK / ICAR project posts (SRF, YP, Technical Assistant)",
-      "category": "research",
-      "apply_page": "https://icar.org.in/",
-      "checklist": "icar",
-      "score": 4,
-      "matched": [
-        "senior research fellow",
-        "recruitment"
-      ],
-      "applied": false,
-      "dismissed": false,
-      "deadline_override": null,
-      "notes": "",
-      "notified": [],
-      "checked_items": [],
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-27",
-      "enriched": true
-    },
     "professor-news-20b8041dd7c9": {
       "title": "MPKV Assistant Professor (Plant Pathology and Microbiology) Recruitment 2026: Apply Offline",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2puY2ljSXZlVndjdUQxRFNNcnpCY3hZN1d6Vl9DZk9BclBsLUR4bF9aU1luNno2RTlFU0FBbXAydllnRzhfT1EtSl9mcFdRaTdfdzRDVGRhSmhPZElzUU1xVUxFcXhOZmhzY2UxNWdzdWJRaVcwcEN5UEZSR2prd1ZUNnJJQmd0VDRRSjRnTUJEanZLYmVKdGsxUjNXcVlJWHRrTE53?oc=5",
@@ -2630,7 +2536,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "fellowship-news-cd4d352089ea": {
@@ -2758,7 +2664,7 @@
       ],
       "checked_items": [],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "professor-news-944d5a556f5c": {
       "title": "PDKV Contractual Assistant Professor (Statistics) Recruitment 2026: Walk-in",
@@ -2789,7 +2695,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "professor-news-0a1a302c593d": {
@@ -2981,7 +2887,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "kvk-projects-news-3abb52ee81e4": {
@@ -3012,7 +2918,7 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     },
     "icar-soil-news-f731a12137ec": {
@@ -3138,201 +3044,201 @@
       "notified": [],
       "checked_items": [],
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "enriched": true
     }
   },
   "meta": {
-    "last_run": "2026-12-29T18:32:04",
-    "new_count": 2,
-    "event_count": 2
+    "last_run": "2026-12-30T09:48:49",
+    "new_count": 0,
+    "event_count": 0
   },
   "source_health": {
     "isro": {
       "ok": true,
       "scanned": 113,
       "found": 1,
-      "at": "2026-12-29T18:29:50"
+      "at": "2026-12-30T09:46:24"
     },
     "nrsc": {
       "ok": true,
       "scanned": 24,
       "found": 0,
-      "at": "2026-12-29T18:29:51"
+      "at": "2026-12-30T09:46:25"
     },
     "asrb": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-29T18:29:53"
+      "at": "2026-12-30T09:46:27"
     },
     "iisr": {
       "ok": true,
       "scanned": 3,
       "found": 0,
-      "at": "2026-12-29T18:29:56"
+      "at": "2026-12-30T09:46:31"
     },
     "iiss-bhopal": {
       "ok": true,
       "scanned": 30,
       "found": 1,
-      "at": "2026-12-29T18:29:56"
+      "at": "2026-12-30T09:46:32"
     },
     "iari": {
       "ok": true,
       "scanned": 0,
       "found": 0,
-      "at": "2026-12-29T18:29:58"
+      "at": "2026-12-30T09:46:34"
     },
     "icar-soil-news": {
       "ok": true,
-      "scanned": 19,
-      "found": 3,
-      "at": "2026-12-29T18:29:58"
+      "scanned": 12,
+      "found": 1,
+      "at": "2026-12-30T09:46:35"
     },
     "icar-news": {
       "ok": true,
-      "scanned": 59,
-      "found": 3,
-      "at": "2026-12-29T18:29:59"
+      "scanned": 57,
+      "found": 4,
+      "at": "2026-12-30T09:46:35"
     },
     "kvk-projects-news": {
       "ok": true,
-      "scanned": 90,
+      "scanned": 85,
       "found": 4,
-      "at": "2026-12-29T18:29:59"
+      "at": "2026-12-30T09:46:35"
     },
     "ibps": {
       "ok": true,
       "scanned": 15,
       "found": 1,
-      "at": "2026-12-29T18:30:02"
+      "at": "2026-12-30T09:46:37"
     },
     "nabard": {
       "ok": false,
       "error": "could not fetch https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (C",
       "expected": true,
-      "at": "2026-12-29T18:31:43"
+      "at": "2026-12-30T09:48:21"
     },
     "nabard-news": {
       "ok": true,
       "scanned": 75,
       "found": 0,
-      "at": "2026-12-29T18:31:44"
+      "at": "2026-12-30T09:48:22"
     },
     "bank-agri-news": {
       "ok": true,
       "scanned": 10,
       "found": 0,
-      "at": "2026-12-29T18:31:44"
+      "at": "2026-12-30T09:48:22"
     },
     "iffco-news": {
       "ok": true,
       "scanned": 23,
       "found": 1,
-      "at": "2026-12-29T18:31:44"
+      "at": "2026-12-30T09:48:22"
     },
     "fert-psu-news": {
       "ok": true,
-      "scanned": 76,
+      "scanned": 77,
       "found": 1,
-      "at": "2026-12-29T18:31:45"
+      "at": "2026-12-30T09:48:23"
     },
     "fci-cwc-news": {
       "ok": true,
-      "scanned": 63,
+      "scanned": 61,
       "found": 0,
-      "at": "2026-12-29T18:31:45"
+      "at": "2026-12-30T09:48:23"
     },
     "dairy-coop-news": {
       "ok": true,
       "scanned": 4,
       "found": 0,
-      "at": "2026-12-29T18:31:46"
+      "at": "2026-12-30T09:48:23"
     },
     "upsc-news": {
       "ok": true,
-      "scanned": 71,
+      "scanned": 72,
       "found": 1,
-      "at": "2026-12-29T18:31:46"
+      "at": "2026-12-30T09:48:24"
     },
     "rac-drdo": {
       "ok": false,
       "error": "could not fetch https://rac.gov.in/: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rac.gov.in', port=443): Fai",
       "expected": true,
-      "at": "2026-12-29T18:31:56"
+      "at": "2026-12-30T09:48:35"
     },
     "central-agri-news": {
       "ok": true,
-      "scanned": 50,
+      "scanned": 52,
       "found": 0,
-      "at": "2026-12-29T18:31:57"
+      "at": "2026-12-30T09:48:35"
     },
     "forest-soil-news": {
       "ok": true,
-      "scanned": 62,
+      "scanned": 63,
       "found": 1,
-      "at": "2026-12-29T18:31:57"
+      "at": "2026-12-30T09:48:36"
     },
     "upsssc-news": {
       "ok": true,
       "scanned": 76,
       "found": 0,
-      "at": "2026-12-29T18:31:58"
+      "at": "2026-12-30T09:48:36"
     },
     "up-agri-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 10,
       "found": 0,
-      "at": "2026-12-29T18:31:58"
+      "at": "2026-12-30T09:48:36"
     },
     "state-psc-news": {
       "ok": true,
       "scanned": 53,
       "found": 0,
-      "at": "2026-12-29T18:31:58"
+      "at": "2026-12-30T09:48:37"
     },
     "state-agri-dept-news": {
       "ok": true,
       "scanned": 1,
       "found": 0,
-      "at": "2026-12-29T18:31:59"
+      "at": "2026-12-30T09:48:37"
     },
     "pau": {
       "ok": true,
       "scanned": 5,
       "found": 1,
-      "at": "2026-12-29T18:32:00"
+      "at": "2026-12-30T09:48:46"
     },
     "professor-news": {
       "ok": true,
-      "scanned": 61,
-      "found": 4,
-      "at": "2026-12-29T18:32:01"
+      "scanned": 55,
+      "found": 3,
+      "at": "2026-12-30T09:48:46"
     },
     "sau-news": {
       "ok": true,
-      "scanned": 63,
+      "scanned": 67,
       "found": 6,
-      "at": "2026-12-29T18:32:01"
+      "at": "2026-12-30T09:48:47"
     },
     "fellowship-news": {
       "ok": true,
-      "scanned": 55,
+      "scanned": 51,
       "found": 1,
-      "at": "2026-12-29T18:32:01"
+      "at": "2026-12-30T09:48:47"
     },
     "private-agri-news": {
       "ok": true,
-      "scanned": 69,
+      "scanned": 68,
       "found": 0,
-      "at": "2026-12-29T18:32:02"
+      "at": "2026-12-30T09:48:48"
     },
     "cgiar-news": {
       "ok": true,
-      "scanned": 9,
+      "scanned": 8,
       "found": 0,
-      "at": "2026-12-29T18:32:02"
+      "at": "2026-12-30T09:48:48"
     }
   }
 }
