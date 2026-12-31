@@ -1,4 +1,17 @@
 {
-  "generated": "2026-12-31T09:49:37",
-  "events": []
+  "generated": "2026-12-31T18:25:59",
+  "events": [
+    {
+      "kind": "new",
+      "id": "upsc-news-94a208fc6eaf",
+      "org": "UPSC (IFoS, Assistant Director & other agri posts)",
+      "title": "MPPSC Forest Service & Agriculture Recruitment 2026-27 Overview",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnZ5WTNGaVZWb3RUV3h6ejVyR2RtOF9NUnRBMG9RSVR5OVNRYU5zWU9vX3Q0X3RjOTU1UlItdThvMHFQLXk2V2FncWhMdFBXMnVQMlpCWGROZWFpZGZyaFIzVkdUMURiUGtzeWxUNDBOQVNSOTgyQlhicGpjeldvcDdFbkdRaXpRbTdMWlFScjk?oc=5",
+      "apply_page": "https://upsconline.gov.in/ora/VacancyNoticePub.php",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    }
+  ]
 }
