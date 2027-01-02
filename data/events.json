@@ -1,4 +1,17 @@
 {
-  "generated": "2027-01-01T18:46:12",
-  "events": []
+  "generated": "2027-01-02T09:33:20",
+  "events": [
+    {
+      "kind": "new",
+      "id": "icar-news-855c043794fa",
+      "org": "ICAR institutes & Agricultural Universities",
+      "title": "JKSSB Agriculture Recruitment 2027 Out For 27 Posts, Check Eligibility & Apply Online",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VcjBYeGRpM3RkSzBCVkVycDJfZGF1V2NaWndFM2pfZTNfR052TUVVTnd0eVNDWURGck9KTWpXSUZDOG8wY2RqNUQ2c2hpS3hLTjdrUG15MTZOX21wXzhqQ2lwOU5OX2xjYV85cldoR2pxUVFPOW52UHo1V0o?oc=5",
+      "apply_page": "https://icar.org.in/",
+      "days_left": null,
+      "last_date": null,
+      "via_news": true,
+      "urgency": "new"
+    }
+  ]
 }
